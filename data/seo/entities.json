@@ -1,0 +1,697 @@
+[
+  {
+    "entityId": "client:clash-verge-rev",
+    "type": "gui-client",
+    "name": "Clash Verge Rev",
+    "englishName": "Clash Verge Rev",
+    "aliases": [
+      "Clash Verge",
+      "Verge Rev",
+      "CVR"
+    ],
+    "canonicalUrl": "/clients/clash-verge-rev/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:v2rayn",
+    "type": "gui-client",
+    "name": "v2rayN",
+    "englishName": "v2rayN",
+    "aliases": [
+      "v2rayN 桌面端",
+      "v2rayN GUI"
+    ],
+    "canonicalUrl": "/clients/v2rayn/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:v2rayng",
+    "type": "gui-client",
+    "name": "v2rayNG",
+    "englishName": "v2rayNG",
+    "aliases": [
+      "v2rayNG 安卓端",
+      "2dust v2rayNG"
+    ],
+    "canonicalUrl": "/clients/v2rayng/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:shadowrocket",
+    "type": "gui-client",
+    "name": "Shadowrocket",
+    "englishName": "Shadowrocket",
+    "aliases": [
+      "小火箭",
+      "Shadowrocket iOS"
+    ],
+    "canonicalUrl": "/clients/shadowrocket/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:flclash",
+    "type": "gui-client",
+    "name": "FlClash",
+    "englishName": "FlClash",
+    "aliases": [
+      "FlClash 跨平台客户端"
+    ],
+    "canonicalUrl": "/clients/flclash/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:hiddify",
+    "type": "gui-client",
+    "name": "Hiddify",
+    "englishName": "Hiddify (Hiddify Next)",
+    "aliases": [
+      "Hiddify Next",
+      "Hiddify App"
+    ],
+    "canonicalUrl": "/clients/hiddify/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:karing",
+    "type": "gui-client",
+    "name": "Karing",
+    "englishName": "Karing",
+    "aliases": [
+      "Karing 代理",
+      "Karing App"
+    ],
+    "canonicalUrl": "/clients/karing/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:clash-mi",
+    "type": "gui-client",
+    "name": "Clash Mi",
+    "englishName": "Clash Mi",
+    "aliases": [
+      "ClashMi"
+    ],
+    "canonicalUrl": "/clients/clash-mi/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:clash-nyanpasu",
+    "type": "gui-client",
+    "name": "Clash Nyanpasu",
+    "englishName": "Clash Nyanpasu",
+    "aliases": [
+      "Nyanpasu"
+    ],
+    "canonicalUrl": "/clients/clash-nyanpasu/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:mihomo-party",
+    "type": "gui-client",
+    "name": "Mihomo Party",
+    "englishName": "Mihomo Party",
+    "aliases": [
+      "Clash Party",
+      "MihomoParty"
+    ],
+    "canonicalUrl": "/clients/mihomo-party/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:clash-meta-for-android",
+    "type": "gui-client",
+    "name": "Clash Meta for Android",
+    "englishName": "ClashMetaForAndroid",
+    "aliases": [
+      "CMFA",
+      "Clash Meta Android"
+    ],
+    "canonicalUrl": "/clients/clash-meta-for-android/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:nekobox",
+    "type": "gui-client",
+    "name": "NekoBox for Android",
+    "englishName": "NekoBox for Android",
+    "aliases": [
+      "NekoBox",
+      "NB4A"
+    ],
+    "canonicalUrl": "/clients/nekobox/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:stash",
+    "type": "gui-client",
+    "name": "Stash",
+    "englishName": "Stash",
+    "aliases": [
+      "Stash iOS",
+      "Stash macOS"
+    ],
+    "canonicalUrl": "/clients/stash/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:quantumult-x",
+    "type": "gui-client",
+    "name": "Quantumult X",
+    "englishName": "Quantumult X",
+    "aliases": [
+      "圈 X",
+      "QX"
+    ],
+    "canonicalUrl": "/clients/quantumult-x/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:surge",
+    "type": "gui-client",
+    "name": "Surge",
+    "englishName": "Surge (Surge 5 / Surge Mac)",
+    "aliases": [
+      "Surge 5",
+      "Surge Mac",
+      "Surge iOS"
+    ],
+    "canonicalUrl": "/clients/surge/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:streisand",
+    "type": "gui-client",
+    "name": "Streisand",
+    "englishName": "Streisand",
+    "aliases": [
+      "Streisand iOS"
+    ],
+    "canonicalUrl": "/clients/streisand/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:potatso",
+    "type": "gui-client",
+    "name": "Potatso",
+    "englishName": "Potatso (Potatso Lite)",
+    "aliases": [
+      "Potatso Lite",
+      "土豆丝"
+    ],
+    "canonicalUrl": "/clients/potatso/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:oneclick",
+    "type": "gui-client",
+    "name": "OneClick",
+    "englishName": "OneClick",
+    "aliases": [
+      "OneClick iOS"
+    ],
+    "canonicalUrl": "/clients/oneclick/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:v2raya",
+    "type": "gui-client",
+    "name": "v2rayA",
+    "englishName": "v2rayA",
+    "aliases": [
+      "v2rayA Web GUI"
+    ],
+    "canonicalUrl": "/clients/v2raya/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:openclash",
+    "type": "router-plugin",
+    "name": "OpenClash",
+    "englishName": "luci-app-openclash",
+    "aliases": [
+      "OpenWrt OpenClash",
+      "OC"
+    ],
+    "canonicalUrl": "/clients/openclash/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:passwall2",
+    "type": "router-plugin",
+    "name": "PassWall2",
+    "englishName": "luci-app-passwall2",
+    "aliases": [
+      "PassWall 2",
+      "PW2"
+    ],
+    "canonicalUrl": "/clients/passwall2/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:nikki",
+    "type": "router-plugin",
+    "name": "Nikki",
+    "englishName": "OpenWrt-nikki",
+    "aliases": [
+      "luci-app-nikki"
+    ],
+    "canonicalUrl": "/clients/nikki/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:homeproxy",
+    "type": "router-plugin",
+    "name": "HomeProxy",
+    "englishName": "luci-app-homeproxy",
+    "aliases": [
+      "HomeProxy OpenWrt"
+    ],
+    "canonicalUrl": "/clients/homeproxy/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:mihomo",
+    "type": "core",
+    "name": "Mihomo",
+    "englishName": "mihomo (Clash.Meta)",
+    "aliases": [
+      "Clash.Meta",
+      "Clash Meta 内核",
+      "Mihomo Core"
+    ],
+    "canonicalUrl": "/cores/mihomo",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:sing-box",
+    "type": "core",
+    "name": "sing-box",
+    "englishName": "sing-box",
+    "aliases": [
+      "sing-box 核心",
+      "SFA",
+      "SFI",
+      "SFM"
+    ],
+    "canonicalUrl": "/cores/sing-box",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:xray-core",
+    "type": "core",
+    "name": "Xray-core",
+    "englishName": "Xray-core",
+    "aliases": [
+      "Xray",
+      "Xray 内核"
+    ],
+    "canonicalUrl": "/cores/xray-core",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "client:clash-for-windows",
+    "type": "gui-client",
+    "name": "Clash for Windows",
+    "englishName": "Clash for Windows (Archived)",
+    "aliases": [
+      "CFW",
+      "Clash Windows 老版"
+    ],
+    "canonicalUrl": "/clients/clash-for-windows/",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:guangsuyun",
+    "type": "service-brand",
+    "name": "光速云",
+    "englishName": "Guangsuyun",
+    "aliases": [
+      "光速云机场"
+    ],
+    "canonicalUrl": "/brands/guangsuyun",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:muguang",
+    "type": "service-brand",
+    "name": "暮光加速",
+    "englishName": "Twilight (Muguang)",
+    "aliases": [
+      "muguang",
+      "暮光"
+    ],
+    "canonicalUrl": "/brands/muguang",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:feimao",
+    "type": "service-brand",
+    "name": "飞猫云",
+    "englishName": "FlyCat Cloud",
+    "aliases": [
+      "feimao",
+      "飞猫"
+    ],
+    "canonicalUrl": "/brands/feimao",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:weifeng",
+    "type": "service-brand",
+    "name": "微风网络",
+    "englishName": "Breeze Network",
+    "aliases": [
+      "weifeng",
+      "微风"
+    ],
+    "canonicalUrl": "/brands/weifeng",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:dalaoyun",
+    "type": "service-brand",
+    "name": "大佬云",
+    "englishName": "Dalaoyun",
+    "aliases": [
+      "大佬云机场"
+    ],
+    "canonicalUrl": "/brands/dalaoyun",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:xingdaomeng",
+    "type": "service-brand",
+    "name": "星岛梦",
+    "englishName": "Xingdaomeng",
+    "aliases": [
+      "星岛梦机场"
+    ],
+    "canonicalUrl": "/brands/xingdaomeng",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:yinxingren",
+    "type": "service-brand",
+    "name": "隐形人",
+    "englishName": "Invisible Man",
+    "aliases": [
+      "yinxingren"
+    ],
+    "canonicalUrl": "/brands/yinxingren",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:xiaoming",
+    "type": "service-brand",
+    "name": "小明Cloud",
+    "englishName": "Xiaoming Cloud",
+    "aliases": [
+      "小明云",
+      "xiaoming"
+    ],
+    "canonicalUrl": "/brands/xiaoming",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:wuyou",
+    "type": "service-brand",
+    "name": "无忧链接",
+    "englishName": "WorryFree Link",
+    "aliases": [
+      "wuyou",
+      "无忧"
+    ],
+    "canonicalUrl": "/brands/wuyou",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:weitu",
+    "type": "service-brand",
+    "name": "唯兔云",
+    "englishName": "V2Yun (Weitu)",
+    "aliases": [
+      "weitu",
+      "唯兔"
+    ],
+    "canonicalUrl": "/brands/weitu",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:firefly",
+    "type": "service-brand",
+    "name": "Firefly（萤火虫）",
+    "englishName": "Firefly",
+    "aliases": [
+      "Firefly 萤火虫",
+      "firefly"
+    ],
+    "canonicalUrl": "/brands/firefly",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:ermao",
+    "type": "service-brand",
+    "name": "二猫云",
+    "englishName": "Ermao Cloud",
+    "aliases": [
+      "ermao",
+      "二猫"
+    ],
+    "canonicalUrl": "/brands/ermao",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:yuzhou",
+    "type": "service-brand",
+    "name": "宇宙云",
+    "englishName": "Yuzhou Cloud",
+    "aliases": [
+      "yuzhou",
+      "宇宙"
+    ],
+    "canonicalUrl": "/brands/yuzhou",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:u1s1",
+    "type": "service-brand",
+    "name": "U1S1",
+    "englishName": "U1S1",
+    "aliases": [
+      "u1s1"
+    ],
+    "canonicalUrl": "/brands/u1s1",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:lingmao",
+    "type": "service-brand",
+    "name": "灵猫网络",
+    "englishName": "CivetNet (Lingmao)",
+    "aliases": [
+      "lingmao",
+      "灵猫"
+    ],
+    "canonicalUrl": "/brands/lingmao",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:jilian",
+    "type": "service-brand",
+    "name": "极连云",
+    "englishName": "Jilian Cloud",
+    "aliases": [
+      "jilian",
+      "极连"
+    ],
+    "canonicalUrl": "/brands/jilian",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:guangnian",
+    "type": "service-brand",
+    "name": "光年梯",
+    "englishName": "Lightyear Ladder",
+    "aliases": [
+      "guangnian",
+      "光年"
+    ],
+    "canonicalUrl": "/brands/guangnian",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:yifan",
+    "type": "service-brand",
+    "name": "一翻云",
+    "englishName": "1Fly Cloud",
+    "aliases": [
+      "yifan",
+      "1fly",
+      "一翻"
+    ],
+    "canonicalUrl": "/brands/yifan",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:sogo",
+    "type": "service-brand",
+    "name": "SOGO 云",
+    "englishName": "SOGO Cloud",
+    "aliases": [
+      "sogo",
+      "SOGO云"
+    ],
+    "canonicalUrl": "/brands/sogo",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:kexin",
+    "type": "service-brand",
+    "name": "可信云",
+    "englishName": "Kexin Cloud",
+    "aliases": [
+      "kexin",
+      "可信"
+    ],
+    "canonicalUrl": "/brands/kexin",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:sujie",
+    "type": "service-brand",
+    "name": "速界",
+    "englishName": "SpeedWorld (Sujie)",
+    "aliases": [
+      "sujie",
+      "速界机场"
+    ],
+    "canonicalUrl": "/brands/sujie",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:shanyue",
+    "type": "service-brand",
+    "name": "闪跃",
+    "englishName": "FlashLeap",
+    "aliases": [
+      "shanyue",
+      "闪跃机场"
+    ],
+    "canonicalUrl": "/brands/shanyue",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:quanqiu",
+    "type": "service-brand",
+    "name": "全球云",
+    "englishName": "Global Cloud (Quanqiu)",
+    "aliases": [
+      "quanqiu",
+      "全球云机场"
+    ],
+    "canonicalUrl": "/brands/quanqiu",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:shandianshu",
+    "type": "service-brand",
+    "name": "闪电鼠",
+    "englishName": "Lightning Mouse",
+    "aliases": [
+      "shandianshu"
+    ],
+    "canonicalUrl": "/brands/shandianshu",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:yunjiexian",
+    "type": "service-brand",
+    "name": "云界线",
+    "englishName": "Cloud Boundary",
+    "aliases": [
+      "yunjiexian"
+    ],
+    "canonicalUrl": "/brands/yunjiexian",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:liulianyun",
+    "type": "service-brand",
+    "name": "榴莲云",
+    "englishName": "Durian Cloud",
+    "aliases": [
+      "liulianyun"
+    ],
+    "canonicalUrl": "/brands/liulianyun",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:shenxing",
+    "type": "service-brand",
+    "name": "神行加速",
+    "englishName": "Shenxing Accelerator",
+    "aliases": [
+      "shenxing"
+    ],
+    "canonicalUrl": "/brands/shenxing",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:huanqiuti",
+    "type": "service-brand",
+    "name": "环球梯",
+    "englishName": "Global Ladder",
+    "aliases": [
+      "huanqiuti"
+    ],
+    "canonicalUrl": "/brands/huanqiuti",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:tiziyun",
+    "type": "service-brand",
+    "name": "梯子云",
+    "englishName": "Ladder Cloud (Tiziyun)",
+    "aliases": [
+      "tiziyun",
+      "梯子云机场"
+    ],
+    "canonicalUrl": "/brands/tiziyun",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:lingdong",
+    "type": "service-brand",
+    "name": "灵动云",
+    "englishName": "Lingdong Cloud",
+    "aliases": [
+      "lingdong"
+    ],
+    "canonicalUrl": "/brands/lingdong",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:langwang",
+    "type": "service-brand",
+    "name": "浪网",
+    "englishName": "WaveNet (Langwang)",
+    "aliases": [
+      "langwang",
+      "wavenet"
+    ],
+    "canonicalUrl": "/brands/langwang",
+    "verifiedAt": "2026-11-26"
+  },
+  {
+    "entityId": "brand:edgenova",
+    "type": "service-brand",
+    "name": "边缘节点 EdgeNova",
+    "englishName": "EdgeNova",
+    "aliases": [
+      "EdgeNova",
+      "边缘节点"
+    ],
+    "canonicalUrl": "/brands/edgenova",
+    "verifiedAt": "2026-11-26"
+  }
+]

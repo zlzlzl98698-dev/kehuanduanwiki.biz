@@ -1,0 +1,2727 @@
+[
+  {
+    "clientId": "clash-verge-rev",
+    "entityType": "gui-client",
+    "name": "Clash Verge Rev",
+    "englishName": "Clash Verge Rev",
+    "aliases": [
+      "Clash Verge",
+      "Verge Rev",
+      "CVR"
+    ],
+    "slug": "clash-verge-rev",
+    "logo": "/images/icons/clash-verge-rev.svg",
+    "developer": "Clash Verge Rev 开源社区团队",
+    "officialWebsite": "https://www.clashverge.dev/",
+    "repositoryUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "officialDownloadUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v2.5.10",
+    "releaseDate": "2026-11-03",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x86_64 (amd64)",
+      "ARM64 (aarch64)"
+    ],
+    "packageFormats": [
+      ".exe",
+      ".msi",
+      ".dmg",
+      ".deb",
+      ".rpm",
+      ".AppImage"
+    ],
+    "networkCore": [
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "AnyTLS",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML",
+      "Merge / Script 覆写"
+    ],
+    "subscriptionSupport": "支持标准 Clash / Mihomo 订阅链接与本地 YAML 导入",
+    "tunSupport": "支持（需系统服务模式或管理员权限）",
+    "dnsFeatures": [
+      "Fake-IP",
+      "Redir-Host",
+      "DoH / DoT / DoQ",
+      "DNS 分流与覆写"
+    ],
+    "routingFeatures": [
+      "Rule-Provider",
+      "GeoIP / GeoSite",
+      "策略组测速",
+      "Script / Merge 覆写"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "仅从 clash-verge-rev 官方 GitHub Releases 或 clashverge.dev 获取安装包；切勿下载第三方二次打包或网盘修改版。",
+    "knownIssues": [
+      "Windows 下开启 TUN 模式需安装 Service Mode 服务",
+      "macOS 需区分 Intel (x64) 与 Apple Silicon (arm64) 安装包"
+    ],
+    "alternatives": [
+      "flclash",
+      "clash-nyanpasu",
+      "mihomo-party",
+      "v2rayn"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xiaoming",
+      "xingdaomeng",
+      "weifeng",
+      "tiziyun",
+      "sujie",
+      "kexin"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/clash-verge-rev/clash-verge-rev"
+      },
+      {
+        "label": "官方网站",
+        "url": "https://www.clashverge.dev/"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 Tauri 与 Mihomo 内核的跨平台桌面代理客户端，接替已停更的 Clash for Windows 与早期 Clash Verge，支持 Windows、macOS 与 Linux。",
+    "pros": [
+      "界面现代且支持配置覆写（Merge / Script）",
+      "内置 Mihomo 内核，协议与规则生态完整",
+      "跨 Windows / macOS / Linux 三大桌面平台"
+    ],
+    "cons": [
+      "仅支持桌面系统，不覆盖 Android/iOS",
+      "Windows 启用 TUN 需额外配置系统服务权限"
+    ]
+  },
+  {
+    "clientId": "v2rayn",
+    "entityType": "gui-client",
+    "name": "v2rayN",
+    "englishName": "v2rayN",
+    "aliases": [
+      "v2rayN 桌面端",
+      "v2rayN GUI"
+    ],
+    "slug": "v2rayn",
+    "logo": "/images/icons/v2rayn.svg",
+    "developer": "2dust 开源项目",
+    "officialWebsite": "https://github.com/2dust/v2rayN",
+    "repositoryUrl": "https://github.com/2dust/v2rayN",
+    "officialDownloadUrl": "https://github.com/2dust/v2rayN/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "7.25.6",
+    "releaseDate": "2026-10-11",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x86_64 (amd64)",
+      "ARM64 (aarch64)"
+    ],
+    "packageFormats": [
+      ".zip",
+      ".dmg",
+      ".deb",
+      ".AppImage"
+    ],
+    "networkCore": [
+      "Xray-core",
+      "sing-box",
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Reality",
+      "Hysteria2",
+      "TUIC",
+      "Socks5",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "通用节点链接",
+      "Base64 订阅",
+      "sing-box JSON",
+      "Xray JSON",
+      "Clash 兼容配置"
+    ],
+    "subscriptionSupport": "支持多种节点链接、Base64 订阅及部分 Clash/sing-box 订阅解析",
+    "tunSupport": "支持（基于 sing-box TUN 模式，Windows 需管理员权限）",
+    "dnsFeatures": [
+      "内置路由 DNS",
+      "FakeDNS",
+      "自定义远程/直连 DNS"
+    ],
+    "routingFeatures": [
+      "基础/高级路由规则集",
+      "按进程/域名/IP 分流",
+      "多核心切换"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "官方仅通过 github.com/2dust/v2rayN 发布，警惕仿冒域名网站捆绑木马。",
+    "knownIssues": [
+      "部分包体区分含核版（With-Core）与无核版",
+      "Linux / macOS 版本对系统依赖要求需按 Release 说明核对"
+    ],
+    "alternatives": [
+      "clash-verge-rev",
+      "flclash",
+      "hiddify",
+      "karing"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "weifeng",
+      "tiziyun",
+      "yifan",
+      "kexin",
+      "sujie"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/2dust/v2rayN"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "长期维护的多核心桌面客户端，原生围绕 Xray-core 与 sing-box 构建，近年来已拓展至 macOS 与 Linux 平台，适合多协议与精细路由管理。",
+    "pros": [
+      "多核心调度能力强，VLESS/Reality 支持迅速",
+      "开源透明，长期由 2dust 持续维护",
+      "Windows 生态下教程与排障资料最丰富"
+    ],
+    "cons": [
+      "界面偏向工程参数风格，新手上手成本略高于一键式客户端",
+      "Clash 复杂策略组交互不如 Mihomo 专用客户端直观"
+    ]
+  },
+  {
+    "clientId": "v2rayng",
+    "entityType": "gui-client",
+    "name": "v2rayNG",
+    "englishName": "v2rayNG",
+    "aliases": [
+      "v2rayNG 安卓端",
+      "2dust v2rayNG"
+    ],
+    "slug": "v2rayng",
+    "logo": "/images/icons/v2rayng.svg",
+    "developer": "2dust 开源项目",
+    "officialWebsite": "https://github.com/2dust/v2rayNG",
+    "repositoryUrl": "https://github.com/2dust/v2rayNG",
+    "officialDownloadUrl": "https://github.com/2dust/v2rayNG/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "2.3.15",
+    "releaseDate": "2026-11-01",
+    "operatingSystems": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64",
+      "universal"
+    ],
+    "packageFormats": [
+      ".apk"
+    ],
+    "networkCore": [
+      "Xray-core"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Reality",
+      "Hysteria2",
+      "WireGuard",
+      "Socks5"
+    ],
+    "configurationFormats": [
+      "通用节点链接",
+      "Base64 订阅",
+      "Xray JSON"
+    ],
+    "subscriptionSupport": "支持通用 Base64 订阅、二维码扫描与剪贴板导入；原生不直接解析复杂 Clash YAML 策略组",
+    "tunSupport": "通过 Android VpnService 实现全局或分应用代理",
+    "dnsFeatures": [
+      "自定义远程/直连 DNS",
+      "FakeDNS",
+      "分流 DNS"
+    ],
+    "routingFeatures": [
+      "绕过局域网及中国大陆地址",
+      "自定义规则集",
+      "分应用代理"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "建议优先从 GitHub Releases 或 F-Droid 官方渠道核对 APK 签名，避免安装第三方改包。",
+    "knownIssues": [
+      "国产 Android 定制系统需关闭电池优化以防止后台被杀",
+      "仅支持单节点切换，不支持 Clash 风格 YAML 策略组"
+    ],
+    "alternatives": [
+      "flclash",
+      "clash-meta-for-android",
+      "hiddify",
+      "karing"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan",
+      "tiziyun",
+      "weifeng"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/2dust/v2rayNG"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "Android 平台最经典的开源 Xray 客户端，以轻量、省电、协议跟进迅速著称，适合导入通用节点订阅与 VLESS-Reality 节点。",
+    "pros": [
+      "资源占用低、运行稳定",
+      "Xray 协议生态支持完整",
+      "支持分应用代理与多种 ABI 架构 APK"
+    ],
+    "cons": [
+      "不原生解析 Clash YAML 策略组配置",
+      "缺少内置测速面板与可视化流量图"
+    ]
+  },
+  {
+    "clientId": "shadowrocket",
+    "entityType": "gui-client",
+    "name": "Shadowrocket",
+    "englishName": "Shadowrocket",
+    "aliases": [
+      "小火箭",
+      "Shadowrocket iOS"
+    ],
+    "slug": "shadowrocket",
+    "logo": "/images/icons/shadowrocket.svg",
+    "developer": "Shadow Launch Technology Limited",
+    "officialWebsite": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "repositoryUrl": "不开源（App Store 商业闭源应用）",
+    "officialDownloadUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "license": "商业闭源授权",
+    "sourceAvailability": "闭源商业软件",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "待核实（以 App Store 商店页面显示为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "iOS",
+      "iPadOS",
+      "macOS (Apple Silicon)"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "packageFormats": [
+      "App Store"
+    ],
+    "networkCore": [
+      "自研网络引擎"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Reality",
+      "Hysteria2",
+      "TUIC",
+      "WireGuard",
+      "AnyTLS",
+      "Socks5"
+    ],
+    "configurationFormats": [
+      "Shadowrocket Conf",
+      "通用节点订阅",
+      "部分 Clash YAML 转换导入"
+    ],
+    "subscriptionSupport": "广泛支持机场订阅链接、二维码扫描及远程规则配置",
+    "tunSupport": "基于 iOS NEPacketTunnelProvider（系统级 VPN 扩展）",
+    "dnsFeatures": [
+      "自定义 DoH/DoT",
+      "DNS 映射与覆写",
+      "Fallback 分流"
+    ],
+    "routingFeatures": [
+      "基于规则的分流",
+      "脚本与 URL 重写",
+      "按需连接",
+      "流量与请求抓包统计"
+    ],
+    "pricingModel": "商业买断付费（需非中国大陆区 App Store 购买，价格以对应区服为准）",
+    "securityNotes": "仅通过官方 App Store（ID: 932747118）下载；切勿使用来源不明的共享 Apple ID 下载，以免设备被锁定或遭遇隐私风险。",
+    "knownIssues": [
+      "中国大陆区 App Store 未上架，需海外区账号购买",
+      "Apple Silicon Mac 可运行 iOS 版但部分系统桌面特性不如原生 macOS 客户端"
+    ],
+    "alternatives": [
+      "stash",
+      "quantumult-x",
+      "surge",
+      "karing",
+      "clash-mi"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "muguang",
+      "weifeng",
+      "xingdaomeng",
+      "tiziyun",
+      "sujie",
+      "kexin"
+    ],
+    "sources": [
+      {
+        "label": "App Store 官方页面",
+        "url": "https://apps.apple.com/us/app/shadowrocket/id932747118"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "iOS 与 iPadOS 生态普及率最高的付费规则代理客户端（俗称小火箭），支持绝大多数机场订阅格式与现代传输协议，兼顾新手开箱即用与进阶抓包规则。",
+    "pros": [
+      "协议兼容性极广，几乎所有第三方订阅机场均提供专属适配",
+      "一次买断无持续订阅费",
+      "支持请求日志查看与脚本重写"
+    ],
+    "cons": [
+      "非免费软件，且需非国区 App Store 购买",
+      "完全闭源，无法自行审计代码"
+    ]
+  },
+  {
+    "clientId": "flclash",
+    "entityType": "gui-client",
+    "name": "FlClash",
+    "englishName": "FlClash",
+    "aliases": [
+      "FlClash 跨平台客户端"
+    ],
+    "slug": "flclash",
+    "logo": "/images/icons/flclash.svg",
+    "developer": "chen08209",
+    "officialWebsite": "https://github.com/chen08209/FlClash",
+    "repositoryUrl": "https://github.com/chen08209/FlClash",
+    "officialDownloadUrl": "https://github.com/chen08209/FlClash/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v0.9.5",
+    "releaseDate": "2026-11-26",
+    "operatingSystems": [
+      "Windows",
+      "Android",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x86_64 (amd64)",
+      "ARM64 (aarch64)",
+      "arm64-v8a",
+      "armeabi-v7a"
+    ],
+    "packageFormats": [
+      ".exe",
+      ".apk",
+      ".dmg",
+      ".deb",
+      ".AppImage"
+    ],
+    "networkCore": [
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "AnyTLS",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "subscriptionSupport": "原生支持 Clash / Mihomo 订阅配置与多配置切换",
+    "tunSupport": "支持全平台 TUN 模式 / Android VpnService",
+    "dnsFeatures": [
+      "内置 Mihomo DNS",
+      "Fake-IP / Redir-Host",
+      "DoH/DoT"
+    ],
+    "routingFeatures": [
+      "规则模式 / 全局 / 直连",
+      "策略组测速",
+      "WebDAV 配置同步"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "仅从 github.com/chen08209/FlClash/releases 下载各平台对应安装包。",
+    "knownIssues": [
+      "不原生支持 iOS/iPadOS",
+      "对纯 Base64 非 Clash 订阅需依赖服务端或转换"
+    ],
+    "alternatives": [
+      "clash-verge-rev",
+      "clash-mi",
+      "karing",
+      "hiddify"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "weifeng",
+      "tiziyun",
+      "sujie"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/chen08209/FlClash"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 Flutter 与 Mihomo 内核开发的跨平台开源代理客户端，凭借统一简洁界面与跨 Windows/Android/macOS/Linux 的一致体验成为热门选择。",
+    "pros": [
+      "界面直观简洁，手机与电脑操作逻辑统一",
+      "基于 Mihomo 内核，兼容主流 Clash 订阅",
+      "支持 WebDAV 同步配置"
+    ],
+    "cons": [
+      "暂未覆盖 iOS 端",
+      "高级脚本覆写自由度低于 Clash Verge Rev"
+    ]
+  },
+  {
+    "clientId": "hiddify",
+    "entityType": "gui-client",
+    "name": "Hiddify",
+    "englishName": "Hiddify (Hiddify Next)",
+    "aliases": [
+      "Hiddify Next",
+      "Hiddify App"
+    ],
+    "slug": "hiddify",
+    "logo": "/images/icons/hiddify.svg",
+    "developer": "Hiddify 开源团队",
+    "officialWebsite": "https://hiddify.com/",
+    "repositoryUrl": "https://github.com/hiddify/hiddify-app",
+    "officialDownloadUrl": "https://github.com/hiddify/hiddify-app/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v5.9.15",
+    "releaseDate": "2026-11-19",
+    "operatingSystems": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64",
+      "arm64-v8a"
+    ],
+    "packageFormats": [
+      ".exe",
+      ".msix",
+      ".apk",
+      ".ipa",
+      ".dmg",
+      ".AppImage",
+      ".deb",
+      "App Store"
+    ],
+    "networkCore": [
+      "sing-box"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "SSH",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "sing-box JSON",
+      "Clash YAML",
+      "通用订阅链接",
+      "Hiddify Profile"
+    ],
+    "subscriptionSupport": "支持多种主流订阅格式自动识别与自动选点",
+    "tunSupport": "支持全平台 TUN / VPN 模式",
+    "dnsFeatures": [
+      "sing-box DNS 分流",
+      "DoH / DoT",
+      "自动地区分流 DNS"
+    ],
+    "routingFeatures": [
+      "按国家地区一键预设分流",
+      "自动延迟优选",
+      "远程配置选项"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "从 github.com/hiddify/hiddify-app/releases 或官方商店链接安装，注意核对发布者身份。",
+    "knownIssues": [
+      "部分高级用户习惯的 Clash 细粒度策略组界面在自动模式下被简化"
+    ],
+    "alternatives": [
+      "karing",
+      "flclash",
+      "v2rayn",
+      "clash-mi"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan",
+      "tiziyun",
+      "sujie"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/hiddify/hiddify-app"
+      },
+      {
+        "label": "官方网站",
+        "url": "https://hiddify.com/"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 sing-box 核心的全平台开源客户端，主打多协议兼容、订阅格式自适应与开箱即用，覆盖桌面与移动端五大操作系统。",
+    "pros": [
+      "支持 Windows/Android/iOS/macOS/Linux 全平台",
+      "同时兼容 sing-box、Clash 与通用订阅格式",
+      "内置地区分流预设，降低新手配置门槛"
+    ],
+    "cons": [
+      "自动策略选择对需要精细手调规则的高级用户偏黑盒",
+      "部分地区 App Store 上架状态随合规政策波动"
+    ]
+  },
+  {
+    "clientId": "karing",
+    "entityType": "gui-client",
+    "name": "Karing",
+    "englishName": "Karing",
+    "aliases": [
+      "Karing 代理",
+      "Karing App"
+    ],
+    "slug": "karing",
+    "logo": "/images/icons/karing.svg",
+    "developer": "KaringX",
+    "officialWebsite": "https://karing.app/",
+    "repositoryUrl": "https://github.com/KaringX/karing",
+    "officialDownloadUrl": "https://github.com/KaringX/karing/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v1.2.26.2934",
+    "releaseDate": "2026-11-19",
+    "operatingSystems": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux",
+      "tvOS"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "packageFormats": [
+      ".exe",
+      ".apk",
+      ".dmg",
+      ".deb",
+      ".rpm",
+      "App Store"
+    ],
+    "networkCore": [
+      "sing-box"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "sing-box JSON",
+      "V2ray/Xray 通用订阅",
+      "Stash / Shadowrocket 部分兼容"
+    ],
+    "subscriptionSupport": "支持多订阅合并、Clash/sing-box/通用链接混合导入",
+    "tunSupport": "支持全平台 TUN 模式",
+    "dnsFeatures": [
+      "自定义直连/代理 DNS",
+      "FakeIP 切换",
+      "ECS 与分流优化"
+    ],
+    "routingFeatures": [
+      "新手模式/进阶模式切换",
+      "多订阅规则合并",
+      "iCloud/WebDAV 备份"
+    ],
+    "pricingModel": "免费（含 GitHub 开源构建与 App Store 免费下载，部分平台渠道策略以官网为准）",
+    "securityNotes": "通过 karing.app 或 GitHub KaringX 官方发布页核实下载包，iOS 需使用海外区 App Store。",
+    "knownIssues": [
+      "将复杂 Clash 策略组转换为 sing-box 路由时，极少数复杂脚本覆写不完全等效"
+    ],
+    "alternatives": [
+      "hiddify",
+      "clash-mi",
+      "flclash",
+      "shadowrocket"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "tiziyun",
+      "weifeng",
+      "kexin"
+    ],
+    "sources": [
+      {
+        "label": "官方网站",
+        "url": "https://karing.app/"
+      },
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/KaringX/karing"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 sing-box 的全平台客户端，亮点在于兼容多种订阅格式并支持新手极简视图，在 iOS、Android 与桌面端均有完整覆盖。",
+    "pros": [
+      "全平台（含 iOS/tvOS）免费可用",
+      "兼容 Clash、sing-box 与通用订阅，适合多机场用户",
+      "支持配置备份与多订阅组合"
+    ],
+    "cons": [
+      "部分超复杂 Clash 覆写规则迁移需核对等效性",
+      "界面选项较多，开启进阶模式后需要适应"
+    ]
+  },
+  {
+    "clientId": "clash-mi",
+    "entityType": "gui-client",
+    "name": "Clash Mi",
+    "englishName": "Clash Mi",
+    "aliases": [
+      "ClashMi"
+    ],
+    "slug": "clash-mi",
+    "logo": "/images/icons/clash-mi.svg",
+    "developer": "KaringX",
+    "officialWebsite": "https://clashmi.app/",
+    "repositoryUrl": "https://github.com/KaringX/clashmi",
+    "officialDownloadUrl": "https://github.com/KaringX/clashmi/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v1.0.33.1905",
+    "releaseDate": "2026-11-22",
+    "operatingSystems": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "packageFormats": [
+      ".exe",
+      ".apk",
+      ".dmg",
+      ".deb",
+      ".rpm",
+      "App Store"
+    ],
+    "networkCore": [
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "AnyTLS"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "subscriptionSupport": "原生支持 Clash / Mihomo YAML 订阅链接与覆写",
+    "tunSupport": "支持全平台 TUN 模式",
+    "dnsFeatures": [
+      "Mihomo 原生 DNS 配置",
+      "Fake-IP / Redir-Host"
+    ],
+    "routingFeatures": [
+      "完整 Clash 策略组与规则分流",
+      "多端配置同步"
+    ],
+    "pricingModel": "免费开源（App Store 免费下载，需非国区账号）",
+    "securityNotes": "确认官方域名 clashmi.app 与 GitHub 仓库 KaringX/clashmi，避免同名仿冒应用。",
+    "knownIssues": [
+      "侧重 Clash YAML 生态，纯节点链接需配合配置模板使用"
+    ],
+    "alternatives": [
+      "clash-verge-rev",
+      "flclash",
+      "karing",
+      "stash"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "sujie",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "官方网站",
+        "url": "https://clashmi.app/"
+      },
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/KaringX/clashmi"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "由 KaringX 团队打造的轻量级 Mihomo 跨平台客户端，在 iOS、Android、Windows、macOS 与 Linux 上均原生运行 Mihomo 内核与 Clash YAML 配置。",
+    "pros": [
+      "少有的全平台（含 iOS App Store 免费）原生 Mihomo 客户端",
+      "与 Clash 订阅高度兼容",
+      "多端体验一致性强"
+    ],
+    "cons": [
+      "高级调试和可视化图表不如桌面端 Clash Verge Rev 或 Stash 丰富"
+    ]
+  },
+  {
+    "clientId": "clash-nyanpasu",
+    "entityType": "gui-client",
+    "name": "Clash Nyanpasu",
+    "englishName": "Clash Nyanpasu",
+    "aliases": [
+      "Nyanpasu"
+    ],
+    "slug": "clash-nyanpasu",
+    "logo": "/images/icons/clash-nyanpasu.svg",
+    "developer": "LibNyanpasu 团队",
+    "officialWebsite": "https://nyanpasu.elaina.moe/",
+    "repositoryUrl": "https://github.com/libnyanpasu/clash-nyanpasu",
+    "officialDownloadUrl": "https://github.com/libnyanpasu/clash-nyanpasu/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v2.0.1",
+    "releaseDate": "2026-10-31",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "packageFormats": [
+      ".exe",
+      ".msi",
+      ".dmg",
+      ".deb",
+      ".rpm",
+      ".AppImage"
+    ],
+    "networkCore": [
+      "Mihomo",
+      "Clash RS"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML",
+      "Lua/JS 链式覆写"
+    ],
+    "subscriptionSupport": "支持标准 Clash 订阅及增强链式配置合并",
+    "tunSupport": "支持（服务模式或内核授权）",
+    "dnsFeatures": [
+      "基于内置内核的 DNS 配置与覆写"
+    ],
+    "routingFeatures": [
+      "支持多种内核切换",
+      "增强订阅链（Profile Chain）",
+      "实时连接监控"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "仅通过 github.com/libnyanpasu/clash-nyanpasu 下载，核对 Release 哈希。",
+    "knownIssues": [
+      "部分高级配置链语法与 Clash Verge Rev 不完全通用"
+    ],
+    "alternatives": [
+      "clash-verge-rev",
+      "flclash",
+      "mihomo-party"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "weifeng",
+      "sujie"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/libnyanpasu/clash-nyanpasu"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 Tauri 的桌面端 Clash 分支客户端，支持在 Mihomo 与 Clash-RS 等内核间切换，并提供链式配置覆写功能。",
+    "pros": [
+      "支持多内核切换",
+      "配置链覆写能力强",
+      "界面精致，资源监测直观"
+    ],
+    "cons": [
+      "仅限桌面平台",
+      "社区规模与第三方教程数量略小于 Clash Verge Rev"
+    ]
+  },
+  {
+    "clientId": "mihomo-party",
+    "entityType": "gui-client",
+    "name": "Mihomo Party",
+    "englishName": "Mihomo Party",
+    "aliases": [
+      "Clash Party",
+      "MihomoParty"
+    ],
+    "slug": "mihomo-party",
+    "logo": "/images/icons/mihomo-party.svg",
+    "developer": "mihomo-party-org（项目演进需单独核实）",
+    "officialWebsite": "https://github.com/mihomo-party-org/mihomo-party",
+    "repositoryUrl": "https://github.com/mihomo-party-org/mihomo-party",
+    "officialDownloadUrl": "https://github.com/mihomo-party-org/mihomo-party/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（历史仓库与迁移分支需核实）",
+    "maintenanceStatus": "limited",
+    "latestVerifiedVersion": "v2.0.5",
+    "releaseDate": "2026-11-20",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "packageFormats": [
+      ".exe",
+      ".7z",
+      ".dmg",
+      ".deb",
+      ".AppImage"
+    ],
+    "networkCore": [
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML",
+      "覆写脚本"
+    ],
+    "subscriptionSupport": "支持标准 Mihomo/Clash YAML 订阅",
+    "tunSupport": "支持（内置内核与虚拟网卡模式）",
+    "dnsFeatures": [
+      "内置 Mihomo DNS",
+      "Fake-IP / Redir-Host"
+    ],
+    "routingFeatures": [
+      "可视化覆写配置",
+      "子配置管理",
+      "WebDAV 同步"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "由于项目名称与维护仓库经历过变动，使用前必须核实当前官方仓库归属与近期更新记录，不建议未核实直接当作新装首选。",
+    "knownIssues": [
+      "维护状态与仓库变更需单独核实",
+      "历史教程较多但安装前需确认新版本来源可靠性"
+    ],
+    "alternatives": [
+      "clash-verge-rev",
+      "flclash",
+      "clash-nyanpasu"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng"
+    ],
+    "sources": [
+      {
+        "label": "第三方代理客户端资料记录",
+        "url": "local://source/clients"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 Electron 与 Mihomo 的桌面客户端，适合用于历史教程参考和配置迁移场景；按项目最新维护风险提示，不宜未经核实作为新装首选。",
+    "pros": [
+      "可视化配置项丰富，历史中文教程多",
+      "支持子配置与覆写规则"
+    ],
+    "cons": [
+      "Electron 架构内存占用相对较高",
+      "项目维护状态需单独核实，存在版本归属确认风险"
+    ]
+  },
+  {
+    "clientId": "clash-meta-for-android",
+    "entityType": "gui-client",
+    "name": "Clash Meta for Android",
+    "englishName": "ClashMetaForAndroid",
+    "aliases": [
+      "CMFA",
+      "Clash Meta Android"
+    ],
+    "slug": "clash-meta-for-android",
+    "logo": "/images/icons/cmfa.svg",
+    "developer": "MetaCubeX 社区",
+    "officialWebsite": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "repositoryUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "officialDownloadUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v2.11.37",
+    "releaseDate": "2026-11-11",
+    "operatingSystems": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64",
+      "universal"
+    ],
+    "packageFormats": [
+      ".apk"
+    ],
+    "networkCore": [
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "AnyTLS",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "subscriptionSupport": "原生支持 Clash / Mihomo 订阅与配置覆写",
+    "tunSupport": "通过 Android VpnService 实现系统级代理与分应用代理",
+    "dnsFeatures": [
+      "Mihomo DNS",
+      "Fake-IP / Redir-Host",
+      "DoH"
+    ],
+    "routingFeatures": [
+      "完整 Clash 策略组",
+      "分应用白名单/黑名单",
+      "Geo 数据库更新"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "仅从 github.com/MetaCubeX/ClashMetaForAndroid/releases 下载，注意与已停更的原版 Clash for Android（CFA）区分。",
+    "knownIssues": [
+      "无内置复杂 GUI 编辑器，覆写一般通过外部 YAML 或文本配置完成",
+      "部分用户容易误下老旧的 Clash for Android 停更包"
+    ],
+    "alternatives": [
+      "flclash",
+      "v2rayng",
+      "karing",
+      "clash-mi"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "weifeng",
+      "tiziyun",
+      "sujie"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/MetaCubeX/ClashMetaForAndroid"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "MetaCubeX 社区维护的 Android 原生 Mihomo 客户端，承接原 Clash for Android 的使用习惯并持续跟进 VLESS、Hysteria2 等新协议。",
+    "pros": [
+      "原生支持 Mihomo 内核与 Clash 策略组",
+      "体积小巧、省电且适合长期后台运行",
+      "支持分应用访问控制"
+    ],
+    "cons": [
+      "界面较传统，订阅覆写不如 FlClash 直观",
+      "需警惕市场上仿冒 CFA 的虚假 APK"
+    ]
+  },
+  {
+    "clientId": "nekobox",
+    "entityType": "gui-client",
+    "name": "NekoBox for Android",
+    "englishName": "NekoBox for Android",
+    "aliases": [
+      "NekoBox",
+      "NB4A"
+    ],
+    "slug": "nekobox",
+    "logo": "/images/icons/nekobox.svg",
+    "developer": "MatsuriDayo",
+    "officialWebsite": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "repositoryUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "officialDownloadUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "limited",
+    "latestVerifiedVersion": "1.4.2",
+    "releaseDate": "2026-02-09",
+    "operatingSystems": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "packageFormats": [
+      ".apk"
+    ],
+    "networkCore": [
+      "sing-box"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "Naive",
+      "Mieru"
+    ],
+    "configurationFormats": [
+      "通用节点链接",
+      "sing-box JSON",
+      "部分格式订阅"
+    ],
+    "subscriptionSupport": "支持节点订阅与单节点导入，部分格式依赖转换",
+    "tunSupport": "通过 Android VpnService 实现",
+    "dnsFeatures": [
+      "自定义远程/直连 DNS",
+      "sing-box DNS 规则"
+    ],
+    "routingFeatures": [
+      "灵活的节点路由",
+      "分应用代理",
+      "支持自定义插件扩展"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "极重要安全警告：官方项目明确提示维护资源有限，并特别警告切勿使用 Google Play 上同名已被第三方控制的 NekoBox 应用，务必仅核对 GitHub 官方 Releases。",
+    "knownIssues": [
+      "官方维护资源有限，版本迭代慢",
+      "Google Play 存在同名非官方控制版本风险"
+    ],
+    "alternatives": [
+      "v2rayng",
+      "hiddify",
+      "karing",
+      "flclash"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 sing-box 的开源 Android 客户端，功能偏极客向。当前官方维护资源有限，且存在 Google Play 同名应用脱离原开发者控制的严重风险，新用户应优先考虑替代客户端。",
+    "pros": [
+      "支持丰富的冷门与前沿协议插件",
+      "保留细粒度底层配置入口"
+    ],
+    "cons": [
+      "官方明确维护资源有限",
+      "Google Play 同名应用存在被第三方控制的安全警告"
+    ]
+  },
+  {
+    "clientId": "stash",
+    "entityType": "gui-client",
+    "name": "Stash",
+    "englishName": "Stash",
+    "aliases": [
+      "Stash iOS",
+      "Stash macOS"
+    ],
+    "slug": "stash",
+    "logo": "/images/icons/stash.svg",
+    "developer": "Stash App Studio",
+    "officialWebsite": "https://stash.wiki/",
+    "repositoryUrl": "不开源（App Store 商业闭源应用）",
+    "officialDownloadUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "license": "商业闭源授权",
+    "sourceAvailability": "闭源商业软件",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "待核实（以 App Store / 官网为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "iOS",
+      "iPadOS",
+      "macOS",
+      "tvOS"
+    ],
+    "architectures": [
+      "ARM64",
+      "x86_64 (macOS)"
+    ],
+    "packageFormats": [
+      "App Store",
+      ".dmg (macOS 官网版)"
+    ],
+    "networkCore": [
+      "兼容 Clash 规则引擎（自研实现）"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "WireGuard",
+      "Snell"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Stash Stoverride 覆写"
+    ],
+    "subscriptionSupport": "直接兼容标准 Clash / Mihomo YAML 订阅链接，支持覆写模块",
+    "tunSupport": "支持 iOS NEPacketTunnelProvider 与 macOS TUN 增强模式",
+    "dnsFeatures": [
+      "Fake-IP",
+      "DoH / DoT / DoQ",
+      "Nameserver 分流"
+    ],
+    "routingFeatures": [
+      "完整 Clash 策略组",
+      "HTTP 抓包与请求改写",
+      "JavaScript 脚本",
+      "Stoverride 覆写"
+    ],
+    "pricingModel": "商业付费应用（美区 App Store 买断，macOS 独立或跨端授权以官方为准）",
+    "securityNotes": "仅通过官方 App Store 或 stash.wiki 获取。",
+    "knownIssues": [
+      "价格相对 Shadowrocket 更高",
+      "对最新极冷门协议的同步可能略晚于开源 Mihomo 内核"
+    ],
+    "alternatives": [
+      "shadowrocket",
+      "quantumult-x",
+      "surge",
+      "clash-mi"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "weifeng",
+      "sujie",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "Stash 官方文档",
+        "url": "https://stash.wiki/"
+      },
+      {
+        "label": "App Store 页面",
+        "url": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "苹果生态中与 Clash 配置体系契合度极高的商业代理客户端，直接兼容 Clash YAML 策略组并提供现代化的仪表盘、覆写（Stoverride）与抓包能力。",
+    "pros": [
+      "原生兼容 Clash YAML，桌面与 iPhone 配置无缝复用",
+      "界面美观、支持覆写与脚本",
+      "覆盖 iOS / macOS / tvOS"
+    ],
+    "cons": [
+      "商业付费软件，购置成本高于免费开源或 Shadowrocket",
+      "闭源实现"
+    ]
+  },
+  {
+    "clientId": "quantumult-x",
+    "entityType": "gui-client",
+    "name": "Quantumult X",
+    "englishName": "Quantumult X",
+    "aliases": [
+      "圈 X",
+      "QX"
+    ],
+    "slug": "quantumult-x",
+    "logo": "/images/icons/quantumult-x.svg",
+    "developer": "Cross Utility Limited",
+    "officialWebsite": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "repositoryUrl": "不开源（App Store 商业闭源应用）",
+    "officialDownloadUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "license": "商业闭源授权",
+    "sourceAvailability": "闭源商业软件",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "待核实（以 App Store 显示为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "iOS",
+      "iPadOS",
+      "macOS (Apple Silicon)"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "packageFormats": [
+      "App Store"
+    ],
+    "networkCore": [
+      "自研网络引擎"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "HTTP/Socks5"
+    ],
+    "configurationFormats": [
+      "Quantumult X Conf",
+      "resource-parser 解析脚本"
+    ],
+    "subscriptionSupport": "支持节点订阅与解析脚本转换，原生不直接运行 Clash YAML（需 parser）",
+    "tunSupport": "基于 iOS NEPacketTunnelProvider",
+    "dnsFeatures": [
+      "自定义 DNS 服务器与过滤",
+      "DoH"
+    ],
+    "routingFeatures": [
+      "强大分流规则",
+      "HTTP 请求/响应重写",
+      "MITM 抓包",
+      "Task 定时任务与 JS 脚本"
+    ],
+    "pricingModel": "商业付费应用（App Store 付费购买）",
+    "securityNotes": "务必通过官方 App Store（ID: 1443988620）购买，警惕破解版或第三方注入脚本带来的隐私泄露。",
+    "knownIssues": [
+      "对部分新型传输协议（如部分 VLESS-Reality/Hysteria2 场景）兼容进度不如 Shadowrocket 激进",
+      "配置语法门槛较高"
+    ],
+    "alternatives": [
+      "shadowrocket",
+      "stash",
+      "surge"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "weifeng"
+    ],
+    "sources": [
+      {
+        "label": "App Store 页面",
+        "url": "https://apps.apple.com/us/app/quantumult-x/id1443988620"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "iOS 资深用户常用网络调试与规则分流客户端（俗称圈 X），以 MITM 重写、定时脚本与精美 UI 见长，但在新兴协议与开箱即用方面门槛高于 Shadowrocket。",
+    "pros": [
+      "重写（Rewrite）、MITM 与脚本自动化生态极成熟",
+      "界面交互细腻"
+    ],
+    "cons": [
+      "商业付费且无免费版",
+      "配置文件学习成本高，对部分新协议支持相对保守"
+    ]
+  },
+  {
+    "clientId": "surge",
+    "entityType": "gui-client",
+    "name": "Surge",
+    "englishName": "Surge (Surge 5 / Surge Mac)",
+    "aliases": [
+      "Surge 5",
+      "Surge Mac",
+      "Surge iOS"
+    ],
+    "slug": "surge",
+    "logo": "/images/icons/surge.svg",
+    "developer": "Blankwonder / Yachen Liu",
+    "officialWebsite": "https://nssurge.com/",
+    "repositoryUrl": "不开源（商业闭源软件）",
+    "officialDownloadUrl": "https://apps.apple.com/us/app/surge-5/id1442620678",
+    "license": "商业订阅 / 买断授权",
+    "sourceAvailability": "闭源商业软件",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "待核实（以官网 nssurge.com 及 App Store 为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "iOS",
+      "iPadOS",
+      "macOS",
+      "tvOS"
+    ],
+    "architectures": [
+      "ARM64",
+      "x86_64 (macOS)"
+    ],
+    "packageFormats": [
+      "App Store (iOS/tvOS)",
+      ".dmg (macOS 官网)"
+    ],
+    "networkCore": [
+      "Surge 自研网络调试引擎"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Snell",
+      "WireGuard",
+      "HTTP/HTTPS/Socks5"
+    ],
+    "configurationFormats": [
+      "Surge INI Conf",
+      "Surge Module"
+    ],
+    "subscriptionSupport": "支持托管配置、节点列表订阅；部分新协议（如 VLESS）支持情况需以官方版本说明为准",
+    "tunSupport": "支持 iOS NEPacketTunnelProvider 与 macOS Enhanced Mode / Ponte",
+    "dnsFeatures": [
+      "Local DNS Mapping",
+      "DoH / DoT / DoQ",
+      "DNS 并发测速"
+    ],
+    "routingFeatures": [
+      "企业级网络调试仪表盘",
+      "MITM 抓包",
+      "Ponte 内网穿透",
+      "Wi-Fi 辅助与网关模式"
+    ],
+    "pricingModel": "商业付费软件（Surge 5 含应用内购订阅/解锁，Surge Mac 按设备数一次性授权及更新订阅，价格较高）",
+    "securityNotes": "仅从 nssurge.com 或 App Store 官方页面获取，切勿使用破解版（涉及系统根证书与完整流量解密风险）。",
+    "knownIssues": [
+      "授权费用明显高于同类客户端",
+      "VLESS 原生支持不如开源 Mihomo/Xray 体系全面，部分 VLESS 机场需依赖订阅转换或官方说明"
+    ],
+    "alternatives": [
+      "stash",
+      "shadowrocket",
+      "quantumult-x",
+      "clash-verge-rev"
+    ],
+    "compatibleBrands": [
+      "muguang",
+      "xingdaomeng",
+      "weitu",
+      "quanqiu"
+    ],
+    "sources": [
+      {
+        "label": "Surge 官方网站",
+        "url": "https://nssurge.com/"
+      },
+      {
+        "label": "Surge 5 App Store",
+        "url": "https://apps.apple.com/us/app/surge-5/id1442620678"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "苹果生态定位最高端的专业网络调试与代理工具（Surge 5 / Surge Mac），主打精密流量诊断、Ponte 组网与旁路由网关能力，适合开发者与重度网络工程用户。",
+    "pros": [
+      "顶级网络调试与抓包分析能力",
+      "稳定性与 macOS 系统集成度极高",
+      "原生支持 Snell 与 Ponte 异地组网"
+    ],
+    "cons": [
+      "商业授权价格高昂",
+      "并非所有 VLESS 机场都能免转换直接接入"
+    ]
+  },
+  {
+    "clientId": "streisand",
+    "entityType": "gui-client",
+    "name": "Streisand",
+    "englishName": "Streisand",
+    "aliases": [
+      "Streisand iOS"
+    ],
+    "slug": "streisand",
+    "logo": "/images/icons/streisand.svg",
+    "developer": "Streisand App",
+    "officialWebsite": "https://apps.apple.com/us/app/streisand/id6450534064",
+    "repositoryUrl": "不开源（App Store 闭源应用）",
+    "officialDownloadUrl": "https://apps.apple.com/us/app/streisand/id6450534064",
+    "license": "商业免费/内购（以商店显示为准）",
+    "sourceAvailability": "闭源应用",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "待核实（以 App Store 显示为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "iOS",
+      "iPadOS",
+      "macOS (Apple Silicon)"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "packageFormats": [
+      "App Store"
+    ],
+    "networkCore": [
+      "Xray / sing-box 兼容引擎"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "Reality",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "通用节点链接",
+      "Base64 订阅"
+    ],
+    "subscriptionSupport": "支持标准 V2Ray/Xray 节点链接与订阅导入",
+    "tunSupport": "基于 iOS NEPacketTunnelProvider",
+    "dnsFeatures": [
+      "基础 DNS 设置与分流"
+    ],
+    "routingFeatures": [
+      "基础白名单/黑名单分流规则",
+      "按需连接"
+    ],
+    "pricingModel": "App Store 免费下载（具体内购项目以地区商店为准）",
+    "securityNotes": "通过 App Store 官方 ID 6450534064 下载安装，注意区分仿冒应用。",
+    "knownIssues": [
+      "不适合依赖复杂 Clash YAML 策略组的用户",
+      "高级调试能力弱于 Shadowrocket/Surge"
+    ],
+    "alternatives": [
+      "shadowrocket",
+      "karing",
+      "hiddify",
+      "oneclick"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "App Store 页面",
+        "url": "https://apps.apple.com/us/app/streisand/id6450534064"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "iOS 端免费可用的多协议代理客户端，重点支持 VLESS、VMess、Trojan、Hysteria2 等协议，适合在无付费购买条件时配合通用订阅使用。",
+    "pros": [
+      "基础版本免费下载",
+      "对 VLESS/Reality 等协议支持较好"
+    ],
+    "cons": [
+      "闭源且高级规则生态弱于 Shadowrocket 与 Stash"
+    ]
+  },
+  {
+    "clientId": "potatso",
+    "entityType": "gui-client",
+    "name": "Potatso",
+    "englishName": "Potatso (Potatso Lite)",
+    "aliases": [
+      "Potatso Lite",
+      "土豆丝"
+    ],
+    "slug": "potatso",
+    "logo": "/images/icons/potatso.svg",
+    "developer": "Potatso Lab",
+    "officialWebsite": "https://apps.apple.com/us/app/potatso-lite/id1239860606",
+    "repositoryUrl": "不开源（App Store 闭源应用）",
+    "officialDownloadUrl": "https://apps.apple.com/us/app/potatso-lite/id1239860606",
+    "license": "商业应用（免费基础版/内购）",
+    "sourceAvailability": "闭源应用",
+    "maintenanceStatus": "limited",
+    "latestVerifiedVersion": "待核实（以 App Store 显示为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "iOS",
+      "iPadOS"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "packageFormats": [
+      "App Store"
+    ],
+    "networkCore": [
+      "传统轻量网络引擎"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "SSR",
+      "SOCKS5",
+      "HTTP(S)"
+    ],
+    "configurationFormats": [
+      "单节点导入",
+      "基础规则集"
+    ],
+    "subscriptionSupport": "支持早期 SS/SSR 订阅，缺乏现代 VLESS/Hysteria2 支持",
+    "tunSupport": "基于 iOS NEPacketTunnelProvider",
+    "dnsFeatures": [
+      "基础自定义 DNS"
+    ],
+    "routingFeatures": [
+      "基础智能分流与代理组"
+    ],
+    "pricingModel": "免费下载（含内购）",
+    "securityNotes": "仅适用于仍在使用 Shadowsocks 等传统协议的兼容场景，不建议作为 VLESS 机场主力端。",
+    "knownIssues": [
+      "不支持 VLESS、Reality、Hysteria2 等现代协议"
+    ],
+    "alternatives": [
+      "shadowrocket",
+      "karing",
+      "clash-mi",
+      "streisand"
+    ],
+    "compatibleBrands": [
+      "quanqiu",
+      "weitu"
+    ],
+    "sources": [
+      {
+        "label": "App Store 页面",
+        "url": "https://apps.apple.com/us/app/potatso-lite/id1239860606"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "历史悠久的 iOS 轻量代理工具，主要面向 Shadowsocks、SSR、SOCKS 与 HTTP(S) 协议，因缺乏 VLESS/Hysteria2 支持，现阶段多作历史兼容用途。",
+    "pros": [
+      "操作极简，老旧 iOS 兼容度高"
+    ],
+    "cons": [
+      "不支持 VLESS、Reality、Hysteria2 等主流新协议",
+      "功能迭代有限"
+    ]
+  },
+  {
+    "clientId": "oneclick",
+    "entityType": "gui-client",
+    "name": "OneClick",
+    "englishName": "OneClick",
+    "aliases": [
+      "OneClick iOS"
+    ],
+    "slug": "oneclick",
+    "logo": "/images/icons/oneclick.svg",
+    "developer": "OneClick 团队",
+    "officialWebsite": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+    "repositoryUrl": "不开源（App Store 闭源应用）",
+    "officialDownloadUrl": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+    "license": "免费应用（以商店政策为准）",
+    "sourceAvailability": "闭源应用",
+    "maintenanceStatus": "limited",
+    "latestVerifiedVersion": "待核实（以 App Store 显示为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "iOS",
+      "iPadOS",
+      "Android"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "packageFormats": [
+      "App Store",
+      "Google Play"
+    ],
+    "networkCore": [
+      "基础代理核心"
+    ],
+    "supportedProtocols": [
+      "VMess",
+      "Shadowsocks",
+      "Trojan"
+    ],
+    "configurationFormats": [
+      "通用节点链接",
+      "基础订阅链接"
+    ],
+    "subscriptionSupport": "支持常规 VMess / Shadowsocks / Trojan 订阅导入",
+    "tunSupport": "基于系统 VPN 接口",
+    "dnsFeatures": [
+      "基础 DNS 设置"
+    ],
+    "routingFeatures": [
+      "基础绕过大陆或全局切换"
+    ],
+    "pricingModel": "免费下载（具体区服策略以 App Store 为准）",
+    "securityNotes": "仅通过官方 App Store 页面核对安装，注意区分同名 VPN 广告应用。",
+    "knownIssues": [
+      "对 VLESS-Reality、Hysteria2 等新协议兼容性不如 Shadowrocket / Karing"
+    ],
+    "alternatives": [
+      "karing",
+      "clash-mi",
+      "shadowrocket",
+      "streisand"
+    ],
+    "compatibleBrands": [
+      "xingdaomeng",
+      "weitu",
+      "quanqiu"
+    ],
+    "sources": [
+      {
+        "label": "App Store 页面",
+        "url": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "面向移动端的轻量免费代理工具，支持 VMess、Shadowsocks、Trojan 与常规订阅导入，适合无复杂分流需求的备用连接。",
+    "pros": [
+      "免费下载、界面简单"
+    ],
+    "cons": [
+      "缺少现代主流协议与 Clash 复杂策略组支持",
+      "规则可定制性有限"
+    ]
+  },
+  {
+    "clientId": "v2raya",
+    "entityType": "gui-client",
+    "name": "v2rayA",
+    "englishName": "v2rayA",
+    "aliases": [
+      "v2rayA Web GUI"
+    ],
+    "slug": "v2raya",
+    "logo": "/images/icons/v2raya.svg",
+    "developer": "v2rayA 开源团队",
+    "officialWebsite": "https://v2raya.org/",
+    "repositoryUrl": "https://github.com/v2rayA/v2rayA",
+    "officialDownloadUrl": "https://github.com/v2rayA/v2rayA/releases",
+    "license": "AGPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v2.5.16",
+    "releaseDate": "2026-11-18",
+    "operatingSystems": [
+      "Linux",
+      "OpenWrt",
+      "Docker"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64",
+      "ARMv7",
+      "MIPS"
+    ],
+    "packageFormats": [
+      ".deb",
+      ".rpm",
+      "AUR",
+      "Docker",
+      ".ipk"
+    ],
+    "networkCore": [
+      "Xray-core",
+      "v2ray-core"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Reality",
+      "TUIC",
+      "Hysteria2"
+    ],
+    "configurationFormats": [
+      "通用节点链接",
+      "Base64 订阅",
+      "RoutingA 分流语法"
+    ],
+    "subscriptionSupport": "支持通过 Web 界面批量导入通用订阅并管理透明代理",
+    "tunSupport": "支持 Linux 透明代理（TProxy / Redirect / TUN）",
+    "dnsFeatures": [
+      "内置透明代理 DNS 防污染",
+      "自定义上游 DoH"
+    ],
+    "routingFeatures": [
+      "RoutingA 自定义规则",
+      "大陆白名单",
+      "透明网关代理"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "Web 管理界面默认监听本地或局域网端口，暴露至公网时务必配置强密码或内网隔离。",
+    "knownIssues": [
+      "无原生桌面 GUI 窗口，需通过浏览器访问 Web 控制台管理",
+      "需自行安装或匹配底层 Xray-core"
+    ],
+    "alternatives": [
+      "clash-verge-rev",
+      "openclash",
+      "passwall2",
+      "homeproxy"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "v2rayA 官方网站",
+        "url": "https://v2raya.org/"
+      },
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/v2rayA/v2rayA"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 Web 管理界面的 Linux 与网关透明代理客户端，无需桌面环境即可通过浏览器控制透明代理与订阅，适合无头服务器、NAS 与部分路由器环境。",
+    "pros": [
+      "适合无图形界面的 Linux 主机、Docker 与软路由",
+      "透明代理与 DNS 防污染设置一体化"
+    ],
+    "cons": [
+      "纯 Web 控制界面，配置逻辑异于传统桌面客户端",
+      "依赖系统底层 nftables/iptables 环境"
+    ]
+  },
+  {
+    "clientId": "openclash",
+    "entityType": "router-plugin",
+    "name": "OpenClash",
+    "englishName": "luci-app-openclash",
+    "aliases": [
+      "OpenWrt OpenClash",
+      "OC"
+    ],
+    "slug": "openclash",
+    "logo": "/images/icons/openclash.svg",
+    "developer": "vernesong",
+    "officialWebsite": "https://github.com/vernesong/OpenClash",
+    "repositoryUrl": "https://github.com/vernesong/OpenClash",
+    "officialDownloadUrl": "https://github.com/vernesong/OpenClash/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v0.48.002",
+    "releaseDate": "2026-10-12",
+    "operatingSystems": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "armv7",
+      "mipsel",
+      "mips"
+    ],
+    "packageFormats": [
+      ".ipk",
+      ".apk (OpenWrt 24.10+)"
+    ],
+    "networkCore": [
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "AnyTLS"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "subscriptionSupport": "原生支持定时拉取 Clash 订阅与多配置切换",
+    "tunSupport": "支持 Fake-IP / Redir-Host 结合 TUN 或 TProxy 透明代理",
+    "dnsFeatures": [
+      "接管 dnsmasq / SmartDNS",
+      "Fake-IP 路由器级分流"
+    ],
+    "routingFeatures": [
+      "局域网设备访问控制",
+      "旁路由兼容",
+      "游戏与流媒体策略组"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "安装前需核对 OpenWrt 固件内核、iptables/nftables 依赖与设备架构，避免因缺少内核模块导致路由器断网。",
+    "knownIssues": [
+      "低配硬路由内存与闪存（<128MB RAM）运行 Mihomo 易内存溢出",
+      "需同时配备正确架构的 Mihomo 内核文件"
+    ],
+    "alternatives": [
+      "nikki",
+      "passwall2",
+      "homeproxy"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "weifeng",
+      "tiziyun",
+      "sogo"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/vernesong/OpenClash"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "OpenWrt 生态使用最广泛的 Mihomo/Clash LuCI 图形管理插件，提供完整的订阅管理、透明代理与局域网分流控制台。",
+    "pros": [
+      "功能极其完整，兼容标准 Clash 订阅",
+      "社区排障经验与第三方集成固件极多"
+    ],
+    "cons": [
+      "依赖项较多，对低内存硬路由不友好",
+      "配置选项复杂，新手易在 DNS 与防火墙模式上出错"
+    ]
+  },
+  {
+    "clientId": "passwall2",
+    "entityType": "router-plugin",
+    "name": "PassWall2",
+    "englishName": "luci-app-passwall2",
+    "aliases": [
+      "PassWall 2",
+      "PW2"
+    ],
+    "slug": "passwall2",
+    "logo": "/images/icons/passwall2.svg",
+    "developer": "xiaorouji 开源社区",
+    "officialWebsite": "https://github.com/xiaorouji/openwrt-passwall2",
+    "repositoryUrl": "https://github.com/xiaorouji/openwrt-passwall2",
+    "officialDownloadUrl": "https://github.com/xiaorouji/openwrt-passwall2/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "待构建脚本或人工核实（以官方 GitHub Releases 为准）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "armv7",
+      "mipsel"
+    ],
+    "packageFormats": [
+      ".ipk",
+      ".apk"
+    ],
+    "networkCore": [
+      "Xray-core",
+      "sing-box"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality"
+    ],
+    "configurationFormats": [
+      "通用节点订阅",
+      "Xray / sing-box 分流规则"
+    ],
+    "subscriptionSupport": "支持节点订阅更新与节点分流（不支持直接解析 Clash 策略组 YAML）",
+    "tunSupport": "支持透明代理（TProxy / Redirect / TUN）",
+    "dnsFeatures": [
+      "集成 Xray/sing-box 内置 DNS 分流",
+      "支持 dnsmasq 协同"
+    ],
+    "routingFeatures": [
+      "基于内置核心的统一分流",
+      "局域网设备黑白名单",
+      "负载均衡与故障切换"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "安装前确认 OpenWrt 版本对应的 ipk/apk 依赖及所选核心包（xray-core 或 sing-box）。",
+    "knownIssues": [
+      "仅接受通用节点订阅，无法直接导入 Clash YAML 策略组"
+    ],
+    "alternatives": [
+      "openclash",
+      "homeproxy",
+      "nikki"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/xiaorouji/openwrt-passwall2"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "基于 Xray-core 与 sing-box 的 OpenWrt 路由透明代理插件，将分流逻辑下沉至核心内部执行，适合通用节点订阅用户。",
+    "pros": [
+      "节点管理清晰，Xray/VLESS 协议支持敏捷",
+      "架构更统一，相比初代减少组件耦合"
+    ],
+    "cons": [
+      "不能直接解析 Clash YAML 策略组",
+      "固件包需按平台架构精确匹配"
+    ]
+  },
+  {
+    "clientId": "nikki",
+    "entityType": "router-plugin",
+    "name": "Nikki",
+    "englishName": "OpenWrt-nikki",
+    "aliases": [
+      "luci-app-nikki"
+    ],
+    "slug": "nikki",
+    "logo": "/images/icons/nikki.svg",
+    "developer": "nikkinikki-org",
+    "officialWebsite": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "repositoryUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "officialDownloadUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v1.26.2",
+    "releaseDate": "2026-10-10",
+    "operatingSystems": [
+      "OpenWrt (24.10+)"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "armv7"
+    ],
+    "packageFormats": [
+      ".apk",
+      ".ipk"
+    ],
+    "networkCore": [
+      "Mihomo"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "AnyTLS"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "subscriptionSupport": "支持 Mihomo 订阅与配置混入（Mixin）",
+    "tunSupport": "支持基于 nftables 的透明代理与 TUN",
+    "dnsFeatures": [
+      "Mihomo 原生 DNS 接管"
+    ],
+    "routingFeatures": [
+      "基于 fw4/nftables 的透明代理",
+      "轻量化 LuCI 界面",
+      "Mixin 覆写"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "务必核实官方 README 要求：Nikki 明确要求 OpenWrt 24.10 及以上版本，基于 firewall4 (nftables)，老旧 iptables 固件无法直接兼容。",
+    "knownIssues": [
+      "明确要求 OpenWrt 24.10 及以上版本",
+      "不支持旧版 fw3/iptables 固件"
+    ],
+    "alternatives": [
+      "openclash",
+      "homeproxy",
+      "passwall2"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/nikkinikki-org/OpenWrt-nikki"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "面向现代 OpenWrt 24.10+ 与 nftables (fw4) 架构设计的轻量化 Mihomo 透明代理插件，代码结构简洁、Mixin 覆写灵活。",
+    "pros": [
+      "原生契合 OpenWrt 24.10+ 与 nftables",
+      "组件精简，内存与配置冗余低于传统大而全插件"
+    ],
+    "cons": [
+      "不兼容 OpenWrt 23.05 及更早旧版固件",
+      "新项目资料相对 OpenClash 较少"
+    ]
+  },
+  {
+    "clientId": "homeproxy",
+    "entityType": "router-plugin",
+    "name": "HomeProxy",
+    "englishName": "luci-app-homeproxy",
+    "aliases": [
+      "HomeProxy OpenWrt"
+    ],
+    "slug": "homeproxy",
+    "logo": "/images/icons/homeproxy.svg",
+    "developer": "immortalwrt",
+    "officialWebsite": "https://github.com/immortalwrt/homeproxy",
+    "repositoryUrl": "https://github.com/immortalwrt/homeproxy",
+    "officialDownloadUrl": "https://github.com/immortalwrt/homeproxy/releases",
+    "license": "GPL-2.0 / GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "待核实（随 ImmortalWrt / OpenWrt 源维护）",
+    "releaseDate": "待核实",
+    "operatingSystems": [
+      "OpenWrt",
+      "ImmortalWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "armv7"
+    ],
+    "packageFormats": [
+      ".ipk",
+      ".apk"
+    ],
+    "networkCore": [
+      "sing-box"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "WireGuard"
+    ],
+    "configurationFormats": [
+      "sing-box JSON",
+      "通用节点订阅"
+    ],
+    "subscriptionSupport": "支持通过节点订阅导入，或配合直接导入 sing-box 配置",
+    "tunSupport": "基于 sing-box TUN 与 nftables 透明代理",
+    "dnsFeatures": [
+      "sing-box 原生 DNS 分流"
+    ],
+    "routingFeatures": [
+      "专为 nftables/fw4 设计",
+      "分节点出站与精细路由规则",
+      "支持 ImmortalWrt 原生集成"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "仅建议安装于支持 firewall4 (nftables) 与对应 sing-box 版本的现代 OpenWrt / ImmortalWrt 固件。",
+    "knownIssues": [
+      "原生面向 sing-box 与节点链接，不直接解析 Clash YAML 策略组",
+      "对旧版 firewall3 固件不兼容"
+    ],
+    "alternatives": [
+      "nikki",
+      "passwall2",
+      "openclash"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/immortalwrt/homeproxy"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "ImmortalWrt 团队主导开发的现代 OpenWrt 路由代理管理插件，基于 sing-box 与 nftables 打造，界面干净且架构现代。",
+    "pros": [
+      "纯正 sing-box + fw4(nftables) 现代路由架构",
+      "无需复杂外部脚本依赖，适合 ImmortalWrt 原生集成"
+    ],
+    "cons": [
+      "不支持直接导入 Clash YAML",
+      "要求现代 OpenWrt 固件版本"
+    ]
+  },
+  {
+    "clientId": "mihomo",
+    "entityType": "core",
+    "name": "Mihomo",
+    "englishName": "mihomo (Clash.Meta)",
+    "aliases": [
+      "Clash.Meta",
+      "Clash Meta 内核",
+      "Mihomo Core"
+    ],
+    "slug": "mihomo",
+    "logo": "/images/icons/mihomo.svg",
+    "developer": "MetaCubeX 团队",
+    "officialWebsite": "https://wiki.metacubex.one/",
+    "repositoryUrl": "https://github.com/MetaCubeX/mihomo",
+    "officialDownloadUrl": "https://github.com/MetaCubeX/mihomo/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v1.19.34",
+    "releaseDate": "2026-11-11",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "OpenWrt",
+      "FreeBSD"
+    ],
+    "architectures": [
+      "amd64",
+      "arm64",
+      "armv7",
+      "386",
+      "mips"
+    ],
+    "packageFormats": [
+      "二进制可执行文件 (.zip / .gz)"
+    ],
+    "networkCore": [
+      "Mihomo（自身即网络核心）"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "AnyTLS",
+      "WireGuard",
+      "Snell"
+    ],
+    "configurationFormats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "subscriptionSupport": "通过 Proxy-Provider / Rule-Provider 或外部 GUI 客户端拉取配置",
+    "tunSupport": "内置 gVisor / System / Mixed TUN 栈",
+    "dnsFeatures": [
+      "Fake-IP",
+      "Redir-Host",
+      "DoH / DoT / DoQ / DoH3",
+      "Respect-Rules"
+    ],
+    "routingFeatures": [
+      "规则引擎",
+      "GeoSite/GeoIP MRS 二进制规则集",
+      "Sniffer 域名嗅探",
+      "RESTful API"
+    ],
+    "pricingModel": "免费开源（核心二进制组件）",
+    "securityNotes": "Mihomo 是底层网络内核而非普通图形客户端，普通用户通常通过 Clash Verge Rev、FlClash、OpenClash 等 GUI 间接使用它。",
+    "knownIssues": [
+      "命令行核心无图形界面，纯配置文件驱动",
+      "Alpha 与正式版特性差异需以 wiki.metacubex.one 文档为准"
+    ],
+    "alternatives": [
+      "sing-box",
+      "xray-core"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "muguang",
+      "xingdaomeng",
+      "weifeng",
+      "tiziyun",
+      "sujie",
+      "kexin"
+    ],
+    "sources": [
+      {
+        "label": "MetaCubeX 官方文档",
+        "url": "https://wiki.metacubex.one/"
+      },
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/MetaCubeX/mihomo"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "开源规则网络核心（原 Clash.Meta），是 Clash Verge Rev、FlClash、Clash Mi、CMFA 与 OpenClash 等主流客户端共同依赖的底层引擎。",
+    "pros": [
+      "协议与 Clash YAML 生态极其完善",
+      "支持 MRS 高性能规则集、TUN、Sniffer 与 AnyTLS 等新特性"
+    ],
+    "cons": [
+      "纯核心程序无桌面图形界面，普通用户需搭配 GUI 客户端使用"
+    ]
+  },
+  {
+    "clientId": "sing-box",
+    "entityType": "core",
+    "name": "sing-box",
+    "englishName": "sing-box",
+    "aliases": [
+      "sing-box 核心",
+      "SFA",
+      "SFI",
+      "SFM"
+    ],
+    "slug": "sing-box",
+    "logo": "/images/icons/sing-box.svg",
+    "developer": "SagerNet (sekai-no-owari)",
+    "officialWebsite": "https://sing-box.sagernet.org/",
+    "repositoryUrl": "https://github.com/SagerNet/sing-box",
+    "officialDownloadUrl": "https://github.com/SagerNet/sing-box/releases",
+    "license": "GPL-3.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v1.14.4",
+    "releaseDate": "2026-10-24",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android (SFA)",
+      "iOS/tvOS (SFI)",
+      "OpenWrt"
+    ],
+    "architectures": [
+      "amd64",
+      "arm64",
+      "armv7",
+      "386"
+    ],
+    "packageFormats": [
+      "二进制核心",
+      "SFA (.apk)",
+      "SFI (App Store)",
+      "SFM (.dmg / App Store)"
+    ],
+    "networkCore": [
+      "sing-box（自身即通用代理核心，同时提供官方图形端 SFA/SFI/SFM）"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "Reality",
+      "ShadowTLS",
+      "WireGuard",
+      "SSH"
+    ],
+    "configurationFormats": [
+      "sing-box JSON",
+      "SRS 二进制规则集"
+    ],
+    "subscriptionSupport": "原生核心使用 JSON 配置；普通机场订阅常借助 Hiddify、Karing、v2rayN 或服务端下发转换",
+    "tunSupport": "原生高性能 TUN 栈",
+    "dnsFeatures": [
+      "统一 JSON DNS 路由表",
+      "FakeIP",
+      "DoH/DoT/DoQ/DoH3"
+    ],
+    "routingFeatures": [
+      "统一 Inbound/Outbound 路由矩阵",
+      "SRS 规则集",
+      "多路复用 sing-mux"
+    ],
+    "pricingModel": "免费开源（核心及官方 SFI/SFA/SFM 客户端免费）",
+    "securityNotes": "请注意区分核心程序 sing-box、官方精简客户端（SFI/SFA/SFM）以及基于 sing-box 开发的第三方 GUI（如 Hiddify、Karing、HomeProxy）。",
+    "knownIssues": [
+      "原生 JSON 配置格式与 Clash YAML 不互通，需转换或由机场专门下发",
+      "版本升级偶有配置字段弃用调整，迁移需关注 Changelog"
+    ],
+    "alternatives": [
+      "mihomo",
+      "xray-core"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan",
+      "tiziyun",
+      "sujie"
+    ],
+    "sources": [
+      {
+        "label": "sing-box 官方文档",
+        "url": "https://sing-box.sagernet.org/"
+      },
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/SagerNet/sing-box"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "新一代通用开源代理平台与网络内核，为 Hiddify、Karing、v2rayN（可选核心）、PassWall2 与 HomeProxy 提供底层能力，并提供官方 SFA/SFI/SFM 客户端。",
+    "pros": [
+      "统一架构覆盖几乎全部现代协议与传输层",
+      "内存占用控制出色，移动端原生客户端免费开源"
+    ],
+    "cons": [
+      "原生 JSON 配置可读性与手工编写门槛较高",
+      "版本间配置字段演进较快"
+    ]
+  },
+  {
+    "clientId": "xray-core",
+    "entityType": "core",
+    "name": "Xray-core",
+    "englishName": "Xray-core",
+    "aliases": [
+      "Xray",
+      "Xray 内核"
+    ],
+    "slug": "xray-core",
+    "logo": "/images/icons/xray.svg",
+    "developer": "XTLS 开源社区",
+    "officialWebsite": "https://xtls.github.io/",
+    "repositoryUrl": "https://github.com/XTLS/Xray-core",
+    "officialDownloadUrl": "https://github.com/XTLS/Xray-core/releases",
+    "license": "MPL-2.0",
+    "sourceAvailability": "开源（GitHub 公开仓库）",
+    "maintenanceStatus": "active",
+    "latestVerifiedVersion": "v26.11.9",
+    "releaseDate": "2026-11-09",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android (经由 GUI 集成)",
+      "OpenWrt"
+    ],
+    "architectures": [
+      "amd64",
+      "arm64",
+      "armv7",
+      "386"
+    ],
+    "packageFormats": [
+      "二进制可执行文件 (.zip)"
+    ],
+    "networkCore": [
+      "Xray-core（自身即网络核心）"
+    ],
+    "supportedProtocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "XTLS Vision",
+      "REALITY",
+      "SplitHTTP / XHTTP"
+    ],
+    "configurationFormats": [
+      "Xray JSON"
+    ],
+    "subscriptionSupport": "需搭配 v2rayN、v2rayNG、v2rayA 或 PassWall2 等前端处理订阅",
+    "tunSupport": "核心本身偏重 Inbound/Outbound 转发，桌面端 TUN 常配合 sing-box 或第三方路由实现",
+    "dnsFeatures": [
+      "内置路由级 DNS",
+      "FakeDNS",
+      "DoH"
+    ],
+    "routingFeatures": [
+      "基于域名/IP/协议的细粒度路由",
+      "XTLS-RPRX-Vision 流控",
+      "REALITY 无服务端证书伪装"
+    ],
+    "pricingModel": "免费开源",
+    "securityNotes": "VLESS 与 REALITY 协议规范的核心发起者；注意核对 GitHub XTLS 官方仓库。",
+    "knownIssues": [
+      "不直接提供图形界面或原生跨平台 TUN 客户端",
+      "侧重 XTLS/VLESS/VMess/Trojan 体系，不原生支持 Hysteria2"
+    ],
+    "alternatives": [
+      "sing-box",
+      "mihomo"
+    ],
+    "compatibleBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "weifeng",
+      "yifan",
+      "tiziyun"
+    ],
+    "sources": [
+      {
+        "label": "XTLS 官方文档",
+        "url": "https://xtls.github.io/"
+      },
+      {
+        "label": "GitHub 官方仓库",
+        "url": "https://github.com/XTLS/Xray-core"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "VLESS、XTLS Vision 与 REALITY 协议的开源参考实现与核心引擎，广泛用于 v2rayN、v2rayNG、v2rayA 与 PassWall2。",
+    "pros": [
+      "VLESS 与 REALITY 协议支持最及时、最原汁原味",
+      "MPL-2.0 协议且运行高效"
+    ],
+    "cons": [
+      "不包含 Hysteria2 等 QUIC 协议族",
+      "无官方图形客户端"
+    ]
+  },
+  {
+    "clientId": "clash-for-windows",
+    "entityType": "gui-client",
+    "name": "Clash for Windows",
+    "englishName": "Clash for Windows (Archived)",
+    "aliases": [
+      "CFW",
+      "Clash Windows 老版"
+    ],
+    "slug": "clash-for-windows",
+    "logo": "/images/icons/cfw-archived.svg",
+    "developer": "Fndroid（原项目已于 2023 年底停止维护并删库）",
+    "officialWebsite": "已下线归档",
+    "repositoryUrl": "已下线（官方仓库已移除）",
+    "officialDownloadUrl": "无官方下载源（已停止维护，请迁移至 Clash Verge Rev 或 FlClash）",
+    "license": "曾为闭源免费软件",
+    "sourceAvailability": "闭源且已停止维护",
+    "maintenanceStatus": "archived",
+    "latestVerifiedVersion": "已停更（无官方后续更新，历史上最终版本为 0.20.x 系列）",
+    "releaseDate": "2023-11（停止维护时间节点）",
+    "operatingSystems": [
+      "Windows",
+      "macOS",
+      "Linux（历史支持）"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "packageFormats": [
+      "已归档，不再提供官方下载"
+    ],
+    "networkCore": [
+      "旧版 Clash / Clash Premium 内核（已停更）"
+    ],
+    "supportedProtocols": [
+      "Shadowsocks",
+      "VMess",
+      "Trojan（缺乏原生 VLESS / Hysteria2 支持）"
+    ],
+    "configurationFormats": [
+      "旧版 Clash YAML"
+    ],
+    "subscriptionSupport": "无法原生兼容 VLESS-Reality、Hysteria2 等新协议机场订阅",
+    "tunSupport": "旧版 Service Mode",
+    "dnsFeatures": [
+      "旧版 Fake-IP / Redir-Host"
+    ],
+    "routingFeatures": [
+      "旧版规则模式（已存在已知漏洞且停止安全补丁）"
+    ],
+    "pricingModel": "已停止维护，强烈建议迁移",
+    "securityNotes": "极高安全警示：Clash for Windows 已于 2023 年底停止维护并撤下官方仓库。当前互联网上声称“CFW 最新版/中文汉化破解版”的网站极易捆绑木马或后门程序，且旧版内核不支持 VLESS/Hysteria2 并存在已披露的远程漏洞，请立即迁移至 Clash Verge Rev、FlClash 或 v2rayN。",
+    "knownIssues": [
+      "已停止安全更新",
+      "原生不支持 VLESS、Reality、Hysteria2",
+      "假冒下载站与投毒安装包泛滥"
+    ],
+    "alternatives": [
+      "clash-verge-rev",
+      "flclash",
+      "clash-nyanpasu",
+      "v2rayn"
+    ],
+    "compatibleBrands": [],
+    "sources": [
+      {
+        "label": "客户端百科安全归档说明",
+        "url": "/risks/unmaintained-software"
+      }
+    ],
+    "verifiedAt": "2026-11-26",
+    "updatedAt": "2026-11-26",
+    "summary": "曾最受欢迎的桌面 Clash 图形客户端，已于 2023 年底停止维护。本站保留该实体档案用于承接历史搜索词、提示第三方投毒风险并指导迁移至 Clash Verge Rev 等活跃开源客户端。",
+    "pros": [
+      "曾建立 Clash YAML 交互与配置体系标准"
+    ],
+    "cons": [
+      "已彻底停止维护与安全修复",
+      "不支持 VLESS / Hysteria2 等现代协议",
+      "网上大量假冒安装包存在高危木马风险"
+    ]
+  }
+]

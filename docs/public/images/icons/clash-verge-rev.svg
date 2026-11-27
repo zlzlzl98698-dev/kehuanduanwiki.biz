@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="10" y="10" width="44" height="44" rx="12" fill="#EEF2FF" stroke="#3B5BDB" stroke-width="3"/>
+  <text x="32" y="38" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#3B5BDB">CV</text>
+</svg>

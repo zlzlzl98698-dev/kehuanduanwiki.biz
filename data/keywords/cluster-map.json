@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-11-26",
+  "baseClusters": [
+    {
+      "clusterId": "clients-core",
+      "pillar": "/clients/",
+      "title": "网络客户端软件百科集群",
+      "primaryIntent": "informational",
+      "count": 27
+    },
+    {
+      "clusterId": "os-platforms",
+      "pillar": "/clients/windows/",
+      "title": "六大操作系统客户端专题",
+      "primaryIntent": "informational",
+      "count": 6
+    },
+    {
+      "clusterId": "official-downloads",
+      "pillar": "/downloads/",
+      "title": "官方软件下载导航集群",
+      "primaryIntent": "navigational",
+      "count": 27
+    },
+    {
+      "clusterId": "software-versions",
+      "pillar": "/versions/",
+      "title": "软件版本档案与更新机制",
+      "primaryIntent": "informational",
+      "count": 27
+    },
+    {
+      "clusterId": "compatibility",
+      "pillar": "/compatibility/",
+      "title": "客户端兼容性数据库",
+      "primaryIntent": "commercial-investigation",
+      "count": 4
+    },
+    {
+      "clusterId": "client-compare",
+      "pillar": "/compare/clients/",
+      "title": "客户端横向对比研究",
+      "primaryIntent": "commercial-investigation",
+      "count": 12
+    },
+    {
+      "clusterId": "brands-review",
+      "pillar": "/brands/",
+      "title": "32家机场品牌独立评测矩阵",
+      "primaryIntent": "commercial-investigation",
+      "count": 32
+    },
+    {
+      "clusterId": "recommend-hub",
+      "pillar": "/recommend/",
+      "title": "机场推荐与兼容选型体系",
+      "primaryIntent": "transactional",
+      "count": 13
+    },
+    {
+      "clusterId": "pricing-hub",
+      "pillar": "/pricing/",
+      "title": "价格与套餐分析体系",
+      "primaryIntent": "commercial-investigation",
+      "count": 14
+    },
+    {
+      "clusterId": "guides-troubleshooting",
+      "pillar": "/guides/",
+      "title": "安装教程、技术原理与故障排查",
+      "primaryIntent": "informational",
+      "count": 42
+    }
+  ],
+  "brandCompareCluster": {
+    "clusterId": "brand-compare",
+    "pillar": "/compare/brands/",
+    "title": "机场品牌横向比较专题集群",
+    "primaryIntent": "comparison",
+    "targets": [
+      "/compare/brands/",
+      "/compare/brands/guangsuyun-vs-feimao",
+      "/compare/brands/guangsuyun-vs-ermao",
+      "/compare/brands/feimao-vs-xingdaomeng",
+      "/compare/brands/yifan-vs-weifeng",
+      "/compare/brands/custom-vs-third-party-brands"
+    ]
+  }
+}

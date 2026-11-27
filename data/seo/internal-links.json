@@ -1,0 +1,42 @@
+[
+  {
+    "from": "/",
+    "to": "/clients/",
+    "anchor": "浏览全部客户端百科"
+  },
+  {
+    "from": "/clients/",
+    "to": "/downloads/",
+    "anchor": "进入官方软件下载中心"
+  },
+  {
+    "from": "/downloads/",
+    "to": "/guides/install",
+    "anchor": "查看安全安装指南"
+  },
+  {
+    "from": "/guides/install",
+    "to": "/compatibility/",
+    "anchor": "核对客户端与机场兼容性"
+  },
+  {
+    "from": "/compatibility/",
+    "to": "/recommend/third-party-compatible/",
+    "anchor": "筛选支持第三方订阅的服务品牌"
+  },
+  {
+    "from": "/recommend/",
+    "to": "/brands/guangsuyun",
+    "anchor": "查看光速云旗舰品牌评测"
+  },
+  {
+    "from": "/brands/guangsuyun",
+    "to": "/brands/guangsuyun-clients",
+    "anchor": "查看光速云客户端适配专题"
+  },
+  {
+    "from": "/risks/unmaintained-software",
+    "to": "/clients/clash-verge-rev/",
+    "anchor": "迁移至 Clash Verge Rev"
+  }
+]

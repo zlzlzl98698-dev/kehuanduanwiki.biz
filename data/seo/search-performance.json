@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "1.0",
+  "note": "供定期导入 Google Search Console (GSC)、Bing Webmaster Tools 及站内 Pagefind 无结果查询词记录；当前初始化为空基线，禁止伪造点击与展示量。",
+  "lastImportedAt": null,
+  "gscQueries": [],
+  "bingQueries": [],
+  "siteZeroHitQueries": []
+}

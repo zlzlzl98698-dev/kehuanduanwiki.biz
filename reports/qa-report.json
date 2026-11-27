@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-11-27T03:00:53.349Z",
+  "totals": {
+    "markdownPages": 360,
+    "clientEntities": 27,
+    "brandEntities": 32,
+    "distPages": 360,
+    "sitemapOk": true,
+    "pagefindOk": true
+  },
+  "errorsCount": 0,
+  "warningsCount": 26,
+  "errors": [],
+  "warnings": [
+    "Brand 光速云 (guangsuyun) has 4 documented data conflict(s).",
+    "Brand 暮光加速 (muguang) has 1 documented data conflict(s).",
+    "Brand 微风网络 (weifeng) has 1 documented data conflict(s).",
+    "Brand 大佬云 (dalaoyun) has 1 documented data conflict(s).",
+    "Brand 星岛梦 (xingdaomeng) has 1 documented data conflict(s).",
+    "Brand 隐形人 (yinxingren) has 1 documented data conflict(s).",
+    "Brand 小明Cloud (xiaoming) has 1 documented data conflict(s).",
+    "Brand 无忧链接 (wuyou) has 1 documented data conflict(s).",
+    "Brand 唯兔云 (weitu) has 1 documented data conflict(s).",
+    "Brand Firefly（萤火虫） (firefly) has 3 documented data conflict(s).",
+    "Brand 二猫云 (ermao) has 2 documented data conflict(s).",
+    "Brand 宇宙云 (yuzhou) has 1 documented data conflict(s).",
+    "Brand U1S1 (u1s1) has 1 documented data conflict(s).",
+    "Brand 灵猫网络 (lingmao) has 2 documented data conflict(s).",
+    "Brand 光年梯 (guangnian) has 1 documented data conflict(s).",
+    "Brand 一翻云 (yifan) has 1 documented data conflict(s).",
+    "Brand SOGO 云 (sogo) has 2 documented data conflict(s).",
+    "Brand 可信云 (kexin) has 2 documented data conflict(s).",
+    "Brand 速界 (sujie) has 1 documented data conflict(s).",
+    "Brand 全球云 (quanqiu) has 2 documented data conflict(s).",
+    "Brand 云界线 (yunjiexian) has 2 documented data conflict(s).",
+    "Brand 榴莲云 (liulianyun) has 1 documented data conflict(s).",
+    "Brand 环球梯 (huanqiuti) has 1 documented data conflict(s).",
+    "Brand 灵动云 (lingdong) has 2 documented data conflict(s).",
+    "Brand 浪网 (langwang) has 1 documented data conflict(s).",
+    "Brand 边缘节点 EdgeNova (edgenova) has 1 documented data conflict(s)."
+  ]
+}

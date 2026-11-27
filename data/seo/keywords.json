@@ -1,0 +1,1795 @@
+[
+  {
+    "keyword": "客户端百科",
+    "variants": [
+      "Client Wiki",
+      "代理客户端百科"
+    ],
+    "intent": "navigational",
+    "entity": "site:root",
+    "platform": "全平台",
+    "targetUrl": "/",
+    "stage": "awareness",
+    "upstream": "/",
+    "downstream": "/clients/",
+    "status": "published",
+    "priority": "P0",
+    "source": "site-architecture",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "代理客户端推荐",
+    "variants": [
+      "好用的代理客户端",
+      "网络客户端大全"
+    ],
+    "intent": "informational",
+    "entity": "cluster:clients",
+    "platform": "全平台",
+    "targetUrl": "/clients/",
+    "stage": "consideration",
+    "upstream": "/",
+    "downstream": "/downloads/",
+    "status": "published",
+    "priority": "P0",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "客户端官方下载",
+    "variants": [
+      "代理软件官网下载",
+      "GitHub Releases 下载"
+    ],
+    "intent": "navigational",
+    "entity": "cluster:downloads",
+    "platform": "全平台",
+    "targetUrl": "/downloads/",
+    "stage": "decision",
+    "upstream": "/clients/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P0",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Windows 代理客户端",
+    "variants": [
+      "Clash for Windows 替代",
+      "Windows 机场客户端"
+    ],
+    "intent": "informational",
+    "entity": "os:windows",
+    "platform": "Windows",
+    "targetUrl": "/clients/windows/",
+    "stage": "consideration",
+    "upstream": "/clients/",
+    "downstream": "/clients/clash-verge-rev/",
+    "status": "published",
+    "priority": "P0",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "安卓代理客户端",
+    "variants": [
+      "Android 客户端下载",
+      "安卓机场软件"
+    ],
+    "intent": "informational",
+    "entity": "os:android",
+    "platform": "Android",
+    "targetUrl": "/clients/android/",
+    "stage": "consideration",
+    "upstream": "/clients/",
+    "downstream": "/clients/v2rayng/",
+    "status": "published",
+    "priority": "P0",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "iOS 代理客户端",
+    "variants": [
+      "苹果客户端",
+      "iPhone 小火箭下载"
+    ],
+    "intent": "informational",
+    "entity": "os:ios",
+    "platform": "iOS",
+    "targetUrl": "/clients/ios/",
+    "stage": "consideration",
+    "upstream": "/clients/",
+    "downstream": "/clients/shadowrocket/",
+    "status": "published",
+    "priority": "P0",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "macOS 代理客户端",
+    "variants": [
+      "Mac 机场软件",
+      "Apple Silicon 客户端"
+    ],
+    "intent": "informational",
+    "entity": "os:macos",
+    "platform": "macOS",
+    "targetUrl": "/clients/macos/",
+    "stage": "consideration",
+    "upstream": "/clients/",
+    "downstream": "/clients/clash-verge-rev/macos",
+    "status": "published",
+    "priority": "P0",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Linux 代理客户端",
+    "variants": [
+      "Linux AppImage DEB 代理",
+      "v2rayA 透明代理"
+    ],
+    "intent": "informational",
+    "entity": "os:linux",
+    "platform": "Linux",
+    "targetUrl": "/clients/linux/",
+    "stage": "consideration",
+    "upstream": "/clients/",
+    "downstream": "/clients/v2raya/",
+    "status": "published",
+    "priority": "P1",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "OpenWrt 软路由代理",
+    "variants": [
+      "OpenClash PassWall2 Nikki HomeProxy"
+    ],
+    "intent": "informational",
+    "entity": "os:openwrt",
+    "platform": "OpenWrt",
+    "targetUrl": "/clients/openwrt/",
+    "stage": "consideration",
+    "upstream": "/clients/",
+    "downstream": "/clients/openclash/",
+    "status": "published",
+    "priority": "P1",
+    "source": "第三方代理客户端.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "客户端兼容性查询",
+    "variants": [
+      "机场支持什么客户端",
+      "协议兼容矩阵"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "cluster:compatibility",
+    "platform": "全平台",
+    "targetUrl": "/compatibility/",
+    "stage": "decision",
+    "upstream": "/clients/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "site-architecture",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "机场推荐",
+    "variants": [
+      "靠谱机场推荐",
+      "支持 Clash 的机场"
+    ],
+    "intent": "transactional",
+    "entity": "cluster:recommend",
+    "platform": "全平台",
+    "targetUrl": "/recommend/",
+    "stage": "decision",
+    "upstream": "/compatibility/",
+    "downstream": "/brands/guangsuyun",
+    "status": "published",
+    "priority": "P0",
+    "source": "推广机场品牌清单.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "光速云评测",
+    "variants": [
+      "光速云官网",
+      "光速云优惠码 AMM",
+      "光速云客户端"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:guangsuyun",
+    "platform": "全平台",
+    "targetUrl": "/brands/guangsuyun",
+    "stage": "decision",
+    "upstream": "/recommend/",
+    "downstream": "/brands/guangsuyun-clients",
+    "status": "published",
+    "priority": "P0",
+    "source": "主推光速云品牌信息.txt",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Verge Rev 介绍",
+    "variants": [
+      "Clash Verge",
+      "Verge Rev",
+      "CVR",
+      "Clash Verge Rev 评测",
+      "Clash Verge Rev 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:clash-verge-rev",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/clash-verge-rev/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/clash-verge-rev/download",
+    "status": "published",
+    "priority": "P0",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Verge Rev 下载",
+    "variants": [
+      "Clash Verge Rev 官网下载",
+      "Clash Verge Rev 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:clash-verge-rev",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/clash-verge-rev/download",
+    "stage": "decision",
+    "upstream": "/clients/clash-verge-rev/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "v2rayN 介绍",
+    "variants": [
+      "v2rayN 桌面端",
+      "v2rayN GUI",
+      "v2rayN 评测",
+      "v2rayN 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:v2rayn",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/v2rayn/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/v2rayn/download",
+    "status": "published",
+    "priority": "P0",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "v2rayN 下载",
+    "variants": [
+      "v2rayN 官网下载",
+      "v2rayN 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:v2rayn",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/v2rayn/download",
+    "stage": "decision",
+    "upstream": "/clients/v2rayn/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "v2rayNG 介绍",
+    "variants": [
+      "v2rayNG 安卓端",
+      "2dust v2rayNG",
+      "v2rayNG 评测",
+      "v2rayNG 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:v2rayng",
+    "platform": "Android",
+    "targetUrl": "/clients/v2rayng/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/v2rayng/download",
+    "status": "published",
+    "priority": "P0",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "v2rayNG 下载",
+    "variants": [
+      "v2rayNG 官网下载",
+      "v2rayNG 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:v2rayng",
+    "platform": "Android",
+    "targetUrl": "/clients/v2rayng/download",
+    "stage": "decision",
+    "upstream": "/clients/v2rayng/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Shadowrocket 介绍",
+    "variants": [
+      "小火箭",
+      "Shadowrocket iOS",
+      "Shadowrocket 评测",
+      "Shadowrocket 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:shadowrocket",
+    "platform": "iOS/iPadOS/macOS (Apple Silicon)",
+    "targetUrl": "/clients/shadowrocket/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/shadowrocket/download",
+    "status": "published",
+    "priority": "P0",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Shadowrocket 下载",
+    "variants": [
+      "Shadowrocket 官网下载",
+      "Shadowrocket 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:shadowrocket",
+    "platform": "iOS/iPadOS/macOS (Apple Silicon)",
+    "targetUrl": "/clients/shadowrocket/download",
+    "stage": "decision",
+    "upstream": "/clients/shadowrocket/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "FlClash 介绍",
+    "variants": [
+      "FlClash 跨平台客户端",
+      "FlClash 评测",
+      "FlClash 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:flclash",
+    "platform": "Windows/Android/macOS/Linux",
+    "targetUrl": "/clients/flclash/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/flclash/download",
+    "status": "published",
+    "priority": "P0",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "FlClash 下载",
+    "variants": [
+      "FlClash 官网下载",
+      "FlClash 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:flclash",
+    "platform": "Windows/Android/macOS/Linux",
+    "targetUrl": "/clients/flclash/download",
+    "stage": "decision",
+    "upstream": "/clients/flclash/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Hiddify 介绍",
+    "variants": [
+      "Hiddify Next",
+      "Hiddify App",
+      "Hiddify 评测",
+      "Hiddify 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:hiddify",
+    "platform": "Windows/Android/iOS/macOS/Linux",
+    "targetUrl": "/clients/hiddify/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/hiddify/download",
+    "status": "published",
+    "priority": "P0",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Hiddify 下载",
+    "variants": [
+      "Hiddify 官网下载",
+      "Hiddify 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:hiddify",
+    "platform": "Windows/Android/iOS/macOS/Linux",
+    "targetUrl": "/clients/hiddify/download",
+    "stage": "decision",
+    "upstream": "/clients/hiddify/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Karing 介绍",
+    "variants": [
+      "Karing 代理",
+      "Karing App",
+      "Karing 评测",
+      "Karing 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:karing",
+    "platform": "Windows/Android/iOS/macOS/Linux/tvOS",
+    "targetUrl": "/clients/karing/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/karing/download",
+    "status": "published",
+    "priority": "P0",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Karing 下载",
+    "variants": [
+      "Karing 官网下载",
+      "Karing 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:karing",
+    "platform": "Windows/Android/iOS/macOS/Linux/tvOS",
+    "targetUrl": "/clients/karing/download",
+    "stage": "decision",
+    "upstream": "/clients/karing/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Mi 介绍",
+    "variants": [
+      "ClashMi",
+      "Clash Mi 评测",
+      "Clash Mi 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:clash-mi",
+    "platform": "Windows/Android/iOS/macOS/Linux",
+    "targetUrl": "/clients/clash-mi/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/clash-mi/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Mi 下载",
+    "variants": [
+      "Clash Mi 官网下载",
+      "Clash Mi 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:clash-mi",
+    "platform": "Windows/Android/iOS/macOS/Linux",
+    "targetUrl": "/clients/clash-mi/download",
+    "stage": "decision",
+    "upstream": "/clients/clash-mi/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Nyanpasu 介绍",
+    "variants": [
+      "Nyanpasu",
+      "Clash Nyanpasu 评测",
+      "Clash Nyanpasu 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:clash-nyanpasu",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/clash-nyanpasu/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/clash-nyanpasu/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Nyanpasu 下载",
+    "variants": [
+      "Clash Nyanpasu 官网下载",
+      "Clash Nyanpasu 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:clash-nyanpasu",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/clash-nyanpasu/download",
+    "stage": "decision",
+    "upstream": "/clients/clash-nyanpasu/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Mihomo Party 介绍",
+    "variants": [
+      "Clash Party",
+      "MihomoParty",
+      "Mihomo Party 评测",
+      "Mihomo Party 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:mihomo-party",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/mihomo-party/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/mihomo-party/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Mihomo Party 下载",
+    "variants": [
+      "Mihomo Party 官网下载",
+      "Mihomo Party 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:mihomo-party",
+    "platform": "Windows/macOS/Linux",
+    "targetUrl": "/clients/mihomo-party/download",
+    "stage": "decision",
+    "upstream": "/clients/mihomo-party/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Meta for Android 介绍",
+    "variants": [
+      "CMFA",
+      "Clash Meta Android",
+      "Clash Meta for Android 评测",
+      "Clash Meta for Android 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:clash-meta-for-android",
+    "platform": "Android",
+    "targetUrl": "/clients/clash-meta-for-android/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/clash-meta-for-android/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash Meta for Android 下载",
+    "variants": [
+      "Clash Meta for Android 官网下载",
+      "Clash Meta for Android 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:clash-meta-for-android",
+    "platform": "Android",
+    "targetUrl": "/clients/clash-meta-for-android/download",
+    "stage": "decision",
+    "upstream": "/clients/clash-meta-for-android/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "NekoBox for Android 介绍",
+    "variants": [
+      "NekoBox",
+      "NB4A",
+      "NekoBox for Android 评测",
+      "NekoBox for Android 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:nekobox",
+    "platform": "Android",
+    "targetUrl": "/clients/nekobox/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/nekobox/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "NekoBox for Android 下载",
+    "variants": [
+      "NekoBox for Android 官网下载",
+      "NekoBox for Android 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:nekobox",
+    "platform": "Android",
+    "targetUrl": "/clients/nekobox/download",
+    "stage": "decision",
+    "upstream": "/clients/nekobox/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Stash 介绍",
+    "variants": [
+      "Stash iOS",
+      "Stash macOS",
+      "Stash 评测",
+      "Stash 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:stash",
+    "platform": "iOS/iPadOS/macOS/tvOS",
+    "targetUrl": "/clients/stash/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/stash/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Stash 下载",
+    "variants": [
+      "Stash 官网下载",
+      "Stash 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:stash",
+    "platform": "iOS/iPadOS/macOS/tvOS",
+    "targetUrl": "/clients/stash/download",
+    "stage": "decision",
+    "upstream": "/clients/stash/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Quantumult X 介绍",
+    "variants": [
+      "圈 X",
+      "QX",
+      "Quantumult X 评测",
+      "Quantumult X 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:quantumult-x",
+    "platform": "iOS/iPadOS/macOS (Apple Silicon)",
+    "targetUrl": "/clients/quantumult-x/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/quantumult-x/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Quantumult X 下载",
+    "variants": [
+      "Quantumult X 官网下载",
+      "Quantumult X 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:quantumult-x",
+    "platform": "iOS/iPadOS/macOS (Apple Silicon)",
+    "targetUrl": "/clients/quantumult-x/download",
+    "stage": "decision",
+    "upstream": "/clients/quantumult-x/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Surge 介绍",
+    "variants": [
+      "Surge 5",
+      "Surge Mac",
+      "Surge iOS",
+      "Surge 评测",
+      "Surge 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:surge",
+    "platform": "iOS/iPadOS/macOS/tvOS",
+    "targetUrl": "/clients/surge/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/surge/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Surge 下载",
+    "variants": [
+      "Surge 官网下载",
+      "Surge 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:surge",
+    "platform": "iOS/iPadOS/macOS/tvOS",
+    "targetUrl": "/clients/surge/download",
+    "stage": "decision",
+    "upstream": "/clients/surge/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Streisand 介绍",
+    "variants": [
+      "Streisand iOS",
+      "Streisand 评测",
+      "Streisand 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:streisand",
+    "platform": "iOS/iPadOS/macOS (Apple Silicon)",
+    "targetUrl": "/clients/streisand/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/streisand/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Streisand 下载",
+    "variants": [
+      "Streisand 官网下载",
+      "Streisand 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:streisand",
+    "platform": "iOS/iPadOS/macOS (Apple Silicon)",
+    "targetUrl": "/clients/streisand/download",
+    "stage": "decision",
+    "upstream": "/clients/streisand/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Potatso 介绍",
+    "variants": [
+      "Potatso Lite",
+      "土豆丝",
+      "Potatso 评测",
+      "Potatso 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:potatso",
+    "platform": "iOS/iPadOS",
+    "targetUrl": "/clients/potatso/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/potatso/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Potatso 下载",
+    "variants": [
+      "Potatso 官网下载",
+      "Potatso 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:potatso",
+    "platform": "iOS/iPadOS",
+    "targetUrl": "/clients/potatso/download",
+    "stage": "decision",
+    "upstream": "/clients/potatso/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "OneClick 介绍",
+    "variants": [
+      "OneClick iOS",
+      "OneClick 评测",
+      "OneClick 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:oneclick",
+    "platform": "iOS/iPadOS/Android",
+    "targetUrl": "/clients/oneclick/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/oneclick/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "OneClick 下载",
+    "variants": [
+      "OneClick 官网下载",
+      "OneClick 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:oneclick",
+    "platform": "iOS/iPadOS/Android",
+    "targetUrl": "/clients/oneclick/download",
+    "stage": "decision",
+    "upstream": "/clients/oneclick/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "v2rayA 介绍",
+    "variants": [
+      "v2rayA Web GUI",
+      "v2rayA 评测",
+      "v2rayA 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:v2raya",
+    "platform": "Linux/OpenWrt/Docker",
+    "targetUrl": "/clients/v2raya/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/v2raya/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "v2rayA 下载",
+    "variants": [
+      "v2rayA 官网下载",
+      "v2rayA 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:v2raya",
+    "platform": "Linux/OpenWrt/Docker",
+    "targetUrl": "/clients/v2raya/download",
+    "stage": "decision",
+    "upstream": "/clients/v2raya/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "OpenClash 介绍",
+    "variants": [
+      "OpenWrt OpenClash",
+      "OC",
+      "OpenClash 评测",
+      "OpenClash 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:openclash",
+    "platform": "OpenWrt",
+    "targetUrl": "/clients/openclash/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/openclash/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "OpenClash 下载",
+    "variants": [
+      "OpenClash 官网下载",
+      "OpenClash 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:openclash",
+    "platform": "OpenWrt",
+    "targetUrl": "/clients/openclash/download",
+    "stage": "decision",
+    "upstream": "/clients/openclash/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "PassWall2 介绍",
+    "variants": [
+      "PassWall 2",
+      "PW2",
+      "PassWall2 评测",
+      "PassWall2 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:passwall2",
+    "platform": "OpenWrt",
+    "targetUrl": "/clients/passwall2/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/passwall2/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "PassWall2 下载",
+    "variants": [
+      "PassWall2 官网下载",
+      "PassWall2 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:passwall2",
+    "platform": "OpenWrt",
+    "targetUrl": "/clients/passwall2/download",
+    "stage": "decision",
+    "upstream": "/clients/passwall2/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Nikki 介绍",
+    "variants": [
+      "luci-app-nikki",
+      "Nikki 评测",
+      "Nikki 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:nikki",
+    "platform": "OpenWrt (24.10+)",
+    "targetUrl": "/clients/nikki/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/nikki/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Nikki 下载",
+    "variants": [
+      "Nikki 官网下载",
+      "Nikki 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:nikki",
+    "platform": "OpenWrt (24.10+)",
+    "targetUrl": "/clients/nikki/download",
+    "stage": "decision",
+    "upstream": "/clients/nikki/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "HomeProxy 介绍",
+    "variants": [
+      "HomeProxy OpenWrt",
+      "HomeProxy 评测",
+      "HomeProxy 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:homeproxy",
+    "platform": "OpenWrt/ImmortalWrt",
+    "targetUrl": "/clients/homeproxy/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/homeproxy/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "HomeProxy 下载",
+    "variants": [
+      "HomeProxy 官网下载",
+      "HomeProxy 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:homeproxy",
+    "platform": "OpenWrt/ImmortalWrt",
+    "targetUrl": "/clients/homeproxy/download",
+    "stage": "decision",
+    "upstream": "/clients/homeproxy/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Mihomo 介绍",
+    "variants": [
+      "Clash.Meta",
+      "Clash Meta 内核",
+      "Mihomo Core",
+      "Mihomo 评测",
+      "Mihomo 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:mihomo",
+    "platform": "Windows/macOS/Linux/Android/OpenWrt/FreeBSD",
+    "targetUrl": "/cores/mihomo",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/guides/",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "sing-box 介绍",
+    "variants": [
+      "sing-box 核心",
+      "SFA",
+      "SFI",
+      "SFM",
+      "sing-box 评测",
+      "sing-box 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:sing-box",
+    "platform": "Windows/macOS/Linux/Android (SFA)/iOS/tvOS (SFI)/OpenWrt",
+    "targetUrl": "/cores/sing-box",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/guides/",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Xray-core 介绍",
+    "variants": [
+      "Xray",
+      "Xray 内核",
+      "Xray-core 评测",
+      "Xray-core 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:xray-core",
+    "platform": "Windows/macOS/Linux/Android (经由 GUI 集成)/OpenWrt",
+    "targetUrl": "/cores/xray-core",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/guides/",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash for Windows 介绍",
+    "variants": [
+      "CFW",
+      "Clash Windows 老版",
+      "Clash for Windows 评测",
+      "Clash for Windows 是什么"
+    ],
+    "intent": "informational",
+    "entity": "client:clash-for-windows",
+    "platform": "Windows/macOS/Linux（历史支持）",
+    "targetUrl": "/clients/clash-for-windows/",
+    "stage": "awareness",
+    "upstream": "/clients/",
+    "downstream": "/clients/clash-for-windows/download",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Clash for Windows 下载",
+    "variants": [
+      "Clash for Windows 官网下载",
+      "Clash for Windows 最新版本"
+    ],
+    "intent": "navigational",
+    "entity": "client:clash-for-windows",
+    "platform": "Windows/macOS/Linux（历史支持）",
+    "targetUrl": "/clients/clash-for-windows/download",
+    "stage": "decision",
+    "upstream": "/clients/clash-for-windows/",
+    "downstream": "/guides/install",
+    "status": "published",
+    "priority": "P1",
+    "source": "clients.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "光速云 评测",
+    "variants": [
+      "光速云 机场",
+      "光速云 客户端支持",
+      "光速云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:guangsuyun",
+    "platform": "Windows/macOS/iOS/Android/Linux（经第三方客户端）/OpenWrt（经第三方客户端）",
+    "targetUrl": "/brands/guangsuyun",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "暮光加速 评测",
+    "variants": [
+      "暮光加速 机场",
+      "暮光加速 客户端支持",
+      "暮光加速 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:muguang",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/muguang",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "飞猫云 评测",
+    "variants": [
+      "飞猫云 机场",
+      "飞猫云 客户端支持",
+      "飞猫云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:feimao",
+    "platform": "专属客户端覆盖常用桌面与移动平台（具体支持列表以官网下载页为准）",
+    "targetUrl": "/brands/feimao",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "微风网络 评测",
+    "variants": [
+      "微风网络 机场",
+      "微风网络 客户端支持",
+      "微风网络 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:weifeng",
+    "platform": "Windows/Android/iOS/macOS/Linux/OpenWrt",
+    "targetUrl": "/brands/weifeng",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "大佬云 评测",
+    "variants": [
+      "大佬云 机场",
+      "大佬云 客户端支持",
+      "大佬云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:dalaoyun",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/dalaoyun",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "星岛梦 评测",
+    "variants": [
+      "星岛梦 机场",
+      "星岛梦 客户端支持",
+      "星岛梦 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:xingdaomeng",
+    "platform": "Windows/macOS/iOS/Android/Linux/OpenWrt",
+    "targetUrl": "/brands/xingdaomeng",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "隐形人 评测",
+    "variants": [
+      "隐形人 机场",
+      "隐形人 客户端支持",
+      "隐形人 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:yinxingren",
+    "platform": "全平台一键配置（具体支持系统版本以官网下载页为准）",
+    "targetUrl": "/brands/yinxingren",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "小明Cloud 评测",
+    "variants": [
+      "小明Cloud 机场",
+      "小明Cloud 客户端支持",
+      "小明Cloud 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:xiaoming",
+    "platform": "Windows/Android/iOS/macOS/Linux/OpenWrt",
+    "targetUrl": "/brands/xiaoming",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "无忧链接 评测",
+    "variants": [
+      "无忧链接 机场",
+      "无忧链接 客户端支持",
+      "无忧链接 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:wuyou",
+    "platform": "支持常见桌面与手机平台（具体安装包以官方客户端下载页为准）",
+    "targetUrl": "/brands/wuyou",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "唯兔云 评测",
+    "variants": [
+      "唯兔云 机场",
+      "唯兔云 客户端支持",
+      "唯兔云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:weitu",
+    "platform": "Windows/macOS/iOS/Android/Linux/OpenWrt",
+    "targetUrl": "/brands/weitu",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "Firefly（萤火虫） 评测",
+    "variants": [
+      "Firefly（萤火虫） 机场",
+      "Firefly（萤火虫） 客户端支持",
+      "Firefly（萤火虫） 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:firefly",
+    "platform": "常见桌面与移动系统（专属客户端覆盖范围以官网为准）",
+    "targetUrl": "/brands/firefly",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P0",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "二猫云 评测",
+    "variants": [
+      "二猫云 机场",
+      "二猫云 客户端支持",
+      "二猫云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:ermao",
+    "platform": "Windows/macOS/iOS/Android",
+    "targetUrl": "/brands/ermao",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "宇宙云 评测",
+    "variants": [
+      "宇宙云 机场",
+      "宇宙云 客户端支持",
+      "宇宙云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:yuzhou",
+    "platform": "待核实",
+    "targetUrl": "/brands/yuzhou",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "U1S1 评测",
+    "variants": [
+      "U1S1 机场",
+      "U1S1 客户端支持",
+      "U1S1 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:u1s1",
+    "platform": "Windows/macOS/iOS/Android/Linux/OpenWrt",
+    "targetUrl": "/brands/u1s1",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "灵猫网络 评测",
+    "variants": [
+      "灵猫网络 机场",
+      "灵猫网络 客户端支持",
+      "灵猫网络 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:lingmao",
+    "platform": "桌面与移动专属客户端（具体支持系统以官网为准）",
+    "targetUrl": "/brands/lingmao",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "极连云 评测",
+    "variants": [
+      "极连云 机场",
+      "极连云 客户端支持",
+      "极连云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:jilian",
+    "platform": "Windows/macOS/iOS/Android",
+    "targetUrl": "/brands/jilian",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "光年梯 评测",
+    "variants": [
+      "光年梯 机场",
+      "光年梯 客户端支持",
+      "光年梯 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:guangnian",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/guangnian",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "一翻云 评测",
+    "variants": [
+      "一翻云 机场",
+      "一翻云 客户端支持",
+      "一翻云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:yifan",
+    "platform": "Windows/Android/iOS/macOS/Linux/OpenWrt",
+    "targetUrl": "/brands/yifan",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "SOGO 云 评测",
+    "variants": [
+      "SOGO 云 机场",
+      "SOGO 云 客户端支持",
+      "SOGO 云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:sogo",
+    "platform": "Windows/macOS/iOS/Android/主流软路由（均限自研端）",
+    "targetUrl": "/brands/sogo",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "可信云 评测",
+    "variants": [
+      "可信云 机场",
+      "可信云 客户端支持",
+      "可信云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:kexin",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/kexin",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "速界 评测",
+    "variants": [
+      "速界 机场",
+      "速界 客户端支持",
+      "速界 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:sujie",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/sujie",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "闪跃 评测",
+    "variants": [
+      "闪跃 机场",
+      "闪跃 客户端支持",
+      "闪跃 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:shanyue",
+    "platform": "官方专属端覆盖常用桌面与移动平台（具体支持列表待核实）",
+    "targetUrl": "/brands/shanyue",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "全球云 评测",
+    "variants": [
+      "全球云 机场",
+      "全球云 客户端支持",
+      "全球云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:quanqiu",
+    "platform": "桌面及移动端专属客户端（具体覆盖系统以官网为准）",
+    "targetUrl": "/brands/quanqiu",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/custom-client/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "闪电鼠 评测",
+    "variants": [
+      "闪电鼠 机场",
+      "闪电鼠 客户端支持",
+      "闪电鼠 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:shandianshu",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/shandianshu",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "云界线 评测",
+    "variants": [
+      "云界线 机场",
+      "云界线 客户端支持",
+      "云界线 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:yunjiexian",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/yunjiexian",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "榴莲云 评测",
+    "variants": [
+      "榴莲云 机场",
+      "榴莲云 客户端支持",
+      "榴莲云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:liulianyun",
+    "platform": "Windows/macOS/iOS/Android",
+    "targetUrl": "/brands/liulianyun",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "神行加速 评测",
+    "variants": [
+      "神行加速 机场",
+      "神行加速 客户端支持",
+      "神行加速 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:shenxing",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/shenxing",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "环球梯 评测",
+    "variants": [
+      "环球梯 机场",
+      "环球梯 客户端支持",
+      "环球梯 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:huanqiuti",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/huanqiuti",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "梯子云 评测",
+    "variants": [
+      "梯子云 机场",
+      "梯子云 客户端支持",
+      "梯子云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:tiziyun",
+    "platform": "Windows/macOS/iOS/Android/Linux/OpenWrt",
+    "targetUrl": "/brands/tiziyun",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "灵动云 评测",
+    "variants": [
+      "灵动云 机场",
+      "灵动云 客户端支持",
+      "灵动云 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:lingdong",
+    "platform": "Windows/macOS/iOS/Android/Linux",
+    "targetUrl": "/brands/lingdong",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "浪网 评测",
+    "variants": [
+      "浪网 机场",
+      "浪网 客户端支持",
+      "浪网 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:langwang",
+    "platform": "待核实",
+    "targetUrl": "/brands/langwang",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "keyword": "边缘节点 EdgeNova 评测",
+    "variants": [
+      "边缘节点 EdgeNova 机场",
+      "边缘节点 EdgeNova 客户端支持",
+      "边缘节点 EdgeNova 套餐价格"
+    ],
+    "intent": "commercial-investigation",
+    "entity": "brand:edgenova",
+    "platform": "待核实",
+    "targetUrl": "/brands/edgenova",
+    "stage": "decision",
+    "upstream": "/brands/",
+    "downstream": "/recommend/third-party-compatible/",
+    "status": "published",
+    "priority": "P1",
+    "source": "brands.json",
+    "updatedAt": "2026-11-26"
+  }
+]

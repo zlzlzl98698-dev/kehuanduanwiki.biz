@@ -1,0 +1,70 @@
+# 客户端百科 (kehuanduanwiki.biz) Apache 静态部署配置
+Options -Indexes +FollowSymLinks
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 强制 HTTPS
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^ https://kehuanduanwiki.biz%{REQUEST_URI} [L,R=301]
+
+  # 规范域名（去除 www）
+  RewriteCond %{HTTP_HOST} ^www\.kehuanduanwiki\.biz$ [NC]
+  RewriteRule ^ https://kehuanduanwiki.biz%{REQUEST_URI} [L,R=301]
+
+  # 合并重复斜杠（// -> /）
+  RewriteCond %{THE_REQUEST} \s/+[^?]*//
+  RewriteRule ^(.*) https://kehuanduanwiki.biz/$1 [L,R=301]
+
+  # 常见历史/大小写路径规范化
+  RewriteRule ^clients/clash-verge/?$ /clients/clash-verge-rev/ [L,R=301]
+  RewriteRule ^clients/v2rayN/?$ /clients/v2rayn/ [L,R=301]
+  RewriteRule ^clients/v2rayNG/?$ /clients/v2rayng/ [L,R=301]
+
+  # 目录与 CleanURL 尾部斜杠 301 规范化（避免同一内容在 /path 与 /path/ 并存）
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^(.+[^/])$ /$1/ [L,R=301]
+
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)/$ /$1 [L,R=301]
+
+  # 已存在文件或目录直接放行
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # VitePress cleanUrls 映射：将无后缀路径映射到 .html 文件
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml application/rss+xml image/svg+xml
+</IfModule>
+
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml application/rss+xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType application/json "access plus 1 hour"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

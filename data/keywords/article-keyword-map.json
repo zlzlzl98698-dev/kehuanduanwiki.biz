@@ -1,0 +1,3638 @@
+[
+  {
+    "id": "KW-001",
+    "keyword": "机场推荐应该看哪些指标",
+    "primaryKeyword": "机场推荐应该看哪些指标",
+    "secondaryKeywords": [
+      "机场推荐应该看哪些指标 指南",
+      "机场推荐应该看哪些指标 2026"
+    ],
+    "longTailQuestions": [
+      "机场推荐应该看哪些指标？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/recommend/",
+    "parentCluster": "recommend-selection",
+    "targetUrl": "/recommend/how-to-choose",
+    "articleTitle": "机场推荐应该看哪些指标",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/recommend/how-to-choose",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "xingdaomeng"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-002",
+    "keyword": "机场推荐里的 IEPL 有什么意义",
+    "primaryKeyword": "机场推荐里的 IEPL 有什么意义",
+    "secondaryKeywords": [
+      "机场推荐里的 IEPL 有什么意义 指南",
+      "机场推荐里的 IEPL 有什么意义 2026"
+    ],
+    "longTailQuestions": [
+      "机场推荐里的 IEPL 有什么意义？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/recommend/",
+    "parentCluster": "recommend-stability",
+    "targetUrl": "/network/iepl",
+    "articleTitle": "机场推荐里的 IEPL 有什么意义",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/network/iepl",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-003",
+    "keyword": "如何判断机场晚高峰是否稳定",
+    "primaryKeyword": "如何判断机场晚高峰是否稳定",
+    "secondaryKeywords": [
+      "如何判断机场晚高峰是否稳定 指南",
+      "如何判断机场晚高峰是否稳定 2026"
+    ],
+    "longTailQuestions": [
+      "如何判断机场晚高峰是否稳定？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/recommend/",
+    "parentCluster": "recommend-stability",
+    "targetUrl": "/recommend/stable",
+    "articleTitle": "如何判断机场晚高峰是否稳定",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/recommend/stable",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "wuyou",
+      "yuzhou"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-004",
+    "keyword": "机场节点数量越多越好吗",
+    "primaryKeyword": "机场节点数量越多越好吗",
+    "secondaryKeywords": [
+      "机场节点数量越多越好吗 指南",
+      "机场节点数量越多越好吗 2026"
+    ],
+    "longTailQuestions": [
+      "机场节点数量越多越好吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/recommend/",
+    "parentCluster": "recommend-selection",
+    "targetUrl": "/recommend/ranking",
+    "articleTitle": "机场节点数量越多越好吗",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/recommend/ranking",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P1",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-005",
+    "keyword": "新手第一次购买机场应该选月付还是年付",
+    "primaryKeyword": "新手第一次购买机场应该选月付还是年付",
+    "secondaryKeywords": [
+      "新手第一次购买机场应该选月付还是年付 指南",
+      "新手第一次购买机场应该选月付还是年付 2026"
+    ],
+    "longTailQuestions": [
+      "新手第一次购买机场应该选月付还是年付？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/recommend/",
+    "parentCluster": "recommend-beginner",
+    "targetUrl": "/recommend/beginner",
+    "articleTitle": "新手第一次购买机场应该选月付还是年付",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/recommend/beginner",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "xiaoming",
+      "yifan"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-006",
+    "keyword": "自研客户端机场适合新手吗",
+    "primaryKeyword": "自研客户端机场适合新手吗",
+    "secondaryKeywords": [
+      "自研客户端机场适合新手吗 指南",
+      "自研客户端机场适合新手吗 2026"
+    ],
+    "longTailQuestions": [
+      "自研客户端机场适合新手吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/recommend/",
+    "parentCluster": "recommend-client-mode",
+    "targetUrl": "/recommend/custom-client/",
+    "articleTitle": "自研客户端机场适合新手吗",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/recommend/custom-client/",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "feimao",
+      "wuyou",
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-007",
+    "keyword": "如何比较两个价格接近的机场",
+    "primaryKeyword": "如何比较两个价格接近的机场",
+    "secondaryKeywords": [
+      "如何比较两个价格接近的机场 指南",
+      "如何比较两个价格接近的机场 2026"
+    ],
+    "longTailQuestions": [
+      "如何比较两个价格接近的机场？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/recommend/",
+    "parentCluster": "brand-compare",
+    "targetUrl": "/compare/brands/",
+    "articleTitle": "如何比较两个价格接近的机场",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": null,
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "feimao",
+      "ermao"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "creating",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-008",
+    "keyword": "机场推荐中的流量倍率是什么意思",
+    "primaryKeyword": "机场推荐中的流量倍率是什么意思",
+    "secondaryKeywords": [
+      "机场推荐中的流量倍率是什么意思 指南",
+      "机场推荐中的流量倍率是什么意思 2026"
+    ],
+    "longTailQuestions": [
+      "机场推荐中的流量倍率是什么意思？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-rules",
+    "targetUrl": "/pricing/traffic-multiplier",
+    "articleTitle": "机场推荐中的流量倍率是什么意思",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/traffic-multiplier",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-009",
+    "keyword": "多设备用户如何选择机场",
+    "primaryKeyword": "多设备用户如何选择机场",
+    "secondaryKeywords": [
+      "多设备用户如何选择机场 指南",
+      "多设备用户如何选择机场 2026"
+    ],
+    "longTailQuestions": [
+      "多设备用户如何选择机场？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/recommend/",
+    "parentCluster": "recommend-multi",
+    "targetUrl": "/recommend/multi-device",
+    "articleTitle": "多设备用户如何选择机场",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/recommend/multi-device",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "yifan"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P1",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-010",
+    "keyword": "10 元左右机场套餐怎么选",
+    "primaryKeyword": "10 元左右机场套餐怎么选",
+    "secondaryKeywords": [
+      "10 元左右机场套餐怎么选 指南",
+      "10 元左右机场套餐怎么选 2026"
+    ],
+    "longTailQuestions": [
+      "10 元左右机场套餐怎么选？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-cheap",
+    "targetUrl": "/pricing/cheap",
+    "articleTitle": "10 元左右机场套餐怎么选",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/cheap",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "xiaoming",
+      "weitu",
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-011",
+    "keyword": "20 元以内月付机场有哪些选择条件",
+    "primaryKeyword": "20 元以内月付机场有哪些选择条件",
+    "secondaryKeywords": [
+      "20 元以内月付机场有哪些选择条件 指南",
+      "20 元以内月付机场有哪些选择条件 2026"
+    ],
+    "longTailQuestions": [
+      "20 元以内月付机场有哪些选择条件？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-monthly",
+    "targetUrl": "/pricing/monthly",
+    "articleTitle": "20 元以内月付机场有哪些选择条件",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/monthly",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "yifan",
+      "weitu",
+      "jilian",
+      "wuyou"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-012",
+    "keyword": "机场年付折算月价怎么算",
+    "primaryKeyword": "机场年付折算月价怎么算",
+    "secondaryKeywords": [
+      "机场年付折算月价怎么算 指南",
+      "机场年付折算月价怎么算 2026"
+    ],
+    "longTailQuestions": [
+      "机场年付折算月价怎么算？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-yearly",
+    "targetUrl": "/pricing/yearly",
+    "articleTitle": "机场年付折算月价怎么算",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/yearly",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "weifeng"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-013",
+    "keyword": "一元机场适合长期使用吗",
+    "primaryKeyword": "一元机场适合长期使用吗",
+    "secondaryKeywords": [
+      "一元机场适合长期使用吗 指南",
+      "一元机场适合长期使用吗 2026"
+    ],
+    "longTailQuestions": [
+      "一元机场适合长期使用吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-low",
+    "targetUrl": "/pricing/1-yuan",
+    "articleTitle": "一元机场适合长期使用吗",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/1-yuan",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "xiaoming"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P1",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-014",
+    "keyword": "一分机场有哪些常见限制",
+    "primaryKeyword": "一分机场有哪些常见限制",
+    "secondaryKeywords": [
+      "一分机场有哪些常见限制 指南",
+      "一分机场有哪些常见限制 2026"
+    ],
+    "longTailQuestions": [
+      "一分机场有哪些常见限制？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-low",
+    "targetUrl": "/pricing/1-fen",
+    "articleTitle": "一分机场有哪些常见限制",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/1-fen",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P1",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-015",
+    "keyword": "100GB 流量够用多久",
+    "primaryKeyword": "100GB 流量够用多久",
+    "secondaryKeywords": [
+      "100GB 流量够用多久 指南",
+      "100GB 流量够用多久 2026"
+    ],
+    "longTailQuestions": [
+      "100GB 流量够用多久？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-entry",
+    "targetUrl": "/pricing/entry",
+    "articleTitle": "100GB 流量够用多久",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/entry",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "yifan",
+      "weitu"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-016",
+    "keyword": "300GB 和 500GB 套餐如何选择",
+    "primaryKeyword": "300GB 和 500GB 套餐如何选择",
+    "secondaryKeywords": [
+      "300GB 和 500GB 套餐如何选择 指南",
+      "300GB 和 500GB 套餐如何选择 2026"
+    ],
+    "longTailQuestions": [
+      "300GB 和 500GB 套餐如何选择？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-high",
+    "targetUrl": "/pricing/high-traffic",
+    "articleTitle": "300GB 和 500GB 套餐如何选择",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/high-traffic",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "yifan",
+      "weifeng"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P1",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-017",
+    "keyword": "不限时机场流量包有什么限制",
+    "primaryKeyword": "不限时机场流量包有什么限制",
+    "secondaryKeywords": [
+      "不限时机场流量包有什么限制 指南",
+      "不限时机场流量包有什么限制 2026"
+    ],
+    "longTailQuestions": [
+      "不限时机场流量包有什么限制？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-backup",
+    "targetUrl": "/pricing/never-expire",
+    "articleTitle": "不限时机场流量包有什么限制",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/never-expire",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "ermao",
+      "xingdaomeng",
+      "weitu"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-018",
+    "keyword": "月付和不限时套餐哪个更划算",
+    "primaryKeyword": "月付和不限时套餐哪个更划算",
+    "secondaryKeywords": [
+      "月付和不限时套餐哪个更划算 指南",
+      "月付和不限时套餐哪个更划算 2026"
+    ],
+    "longTailQuestions": [
+      "月付和不限时套餐哪个更划算？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/pricing/",
+    "parentCluster": "pricing-backup",
+    "targetUrl": "/pricing/value",
+    "articleTitle": "月付和不限时套餐哪个更划算",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/value",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "ermao"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-019",
+    "keyword": "如何判断机场官网是否真实",
+    "primaryKeyword": "如何判断机场官网是否真实",
+    "secondaryKeywords": [
+      "如何判断机场官网是否真实 指南",
+      "如何判断机场官网是否真实 2026"
+    ],
+    "longTailQuestions": [
+      "如何判断机场官网是否真实？"
+    ],
+    "searchIntent": "Navigational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/brands/",
+    "parentCluster": "brands-safety",
+    "targetUrl": "/brands/official-sites",
+    "articleTitle": "如何判断机场官网是否真实",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/brands/official-sites",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "yunjiexian",
+      "huanqiuti",
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-020",
+    "keyword": "机场优惠码无法使用怎么办",
+    "primaryKeyword": "机场优惠码无法使用怎么办",
+    "secondaryKeywords": [
+      "机场优惠码无法使用怎么办 指南",
+      "机场优惠码无法使用怎么办 2026"
+    ],
+    "longTailQuestions": [
+      "机场优惠码无法使用怎么办？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/pricing/",
+    "parentCluster": "brands-coupons",
+    "targetUrl": "/pricing/coupons",
+    "articleTitle": "机场优惠码无法使用怎么办",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/pricing/coupons",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "muguang",
+      "yinxingren"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P1",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-021",
+    "keyword": "光速云和飞猫云有什么区别",
+    "primaryKeyword": "光速云和飞猫云有什么区别",
+    "secondaryKeywords": [
+      "光速云和飞猫云有什么区别 指南",
+      "光速云和飞猫云有什么区别 2026"
+    ],
+    "longTailQuestions": [
+      "光速云和飞猫云有什么区别？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-compare",
+    "targetUrl": "/compare/brands/guangsuyun-vs-feimao",
+    "articleTitle": "光速云和飞猫云有什么区别",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": null,
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "feimao"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "creating",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-022",
+    "keyword": "光速云和二猫云套餐怎么选",
+    "primaryKeyword": "光速云和二猫云套餐怎么选",
+    "secondaryKeywords": [
+      "光速云和二猫云套餐怎么选 指南",
+      "光速云和二猫云套餐怎么选 2026"
+    ],
+    "longTailQuestions": [
+      "光速云和二猫云套餐怎么选？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-compare",
+    "targetUrl": "/compare/brands/guangsuyun-vs-ermao",
+    "articleTitle": "光速云和二猫云套餐怎么选",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": null,
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "ermao"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "creating",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-023",
+    "keyword": "飞猫云和星岛梦哪个更适合新手",
+    "primaryKeyword": "飞猫云和星岛梦哪个更适合新手",
+    "secondaryKeywords": [
+      "飞猫云和星岛梦哪个更适合新手 指南",
+      "飞猫云和星岛梦哪个更适合新手 2026"
+    ],
+    "longTailQuestions": [
+      "飞猫云和星岛梦哪个更适合新手？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-compare",
+    "targetUrl": "/compare/brands/feimao-vs-xingdaomeng",
+    "articleTitle": "飞猫云和星岛梦哪个更适合新手",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": null,
+    "relatedArticles": [],
+    "relatedBrands": [
+      "feimao",
+      "xingdaomeng"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "creating",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-024",
+    "keyword": "一翻云和微风网络对比评测",
+    "primaryKeyword": "一翻云和微风网络对比评测",
+    "secondaryKeywords": [
+      "一翻云和微风网络对比评测 指南",
+      "一翻云和微风网络对比评测 2026"
+    ],
+    "longTailQuestions": [
+      "一翻云和微风网络对比评测？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-compare",
+    "targetUrl": "/compare/brands/yifan-vs-weifeng",
+    "articleTitle": "一翻云和微风网络对比评测",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": null,
+    "relatedArticles": [],
+    "relatedBrands": [
+      "yifan",
+      "weifeng"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P1",
+    "contentStatus": "creating",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-025",
+    "keyword": "专属客户端品牌与第三方订阅品牌比较",
+    "primaryKeyword": "专属客户端品牌与第三方订阅品牌比较",
+    "secondaryKeywords": [
+      "专属客户端品牌与第三方订阅品牌比较 指南",
+      "专属客户端品牌与第三方订阅品牌比较 2026"
+    ],
+    "longTailQuestions": [
+      "专属客户端品牌与第三方订阅品牌比较？"
+    ],
+    "searchIntent": "Comparison",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "comparison",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-compare",
+    "targetUrl": "/compare/brands/custom-vs-third-party-brands",
+    "articleTitle": "专属客户端品牌与第三方订阅品牌比较",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": null,
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "feimao",
+      "xingdaomeng",
+      "wuyou"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "creating",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-026",
+    "keyword": "VPN 与代理有什么区别",
+    "primaryKeyword": "VPN 与代理有什么区别",
+    "secondaryKeywords": [
+      "VPN 与代理有什么区别 指南",
+      "VPN 与代理有什么区别 2026"
+    ],
+    "longTailQuestions": [
+      "VPN 与代理有什么区别？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/vpn/",
+    "parentCluster": "vpn-arch",
+    "targetUrl": "/vpn/vpn-vs-proxy",
+    "articleTitle": "VPN 与代理有什么区别",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/vpn/vpn-vs-proxy",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-027",
+    "keyword": "Clash Verge Rev 如何安装",
+    "primaryKeyword": "Clash Verge Rev 如何安装",
+    "secondaryKeywords": [
+      "Clash Verge Rev 如何安装 指南",
+      "Clash Verge Rev 如何安装 2026"
+    ],
+    "longTailQuestions": [
+      "Clash Verge Rev 如何安装？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/clients/",
+    "parentCluster": "guides-clients",
+    "targetUrl": "/guides/clash-verge",
+    "articleTitle": "Clash Verge Rev 如何安装",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/clash-verge",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-028",
+    "keyword": "Clash Verge TUN 模式怎么设置",
+    "primaryKeyword": "Clash Verge TUN 模式怎么设置",
+    "secondaryKeywords": [
+      "Clash Verge TUN 模式怎么设置 指南",
+      "Clash Verge TUN 模式怎么设置 2026"
+    ],
+    "longTailQuestions": [
+      "Clash Verge TUN 模式怎么设置？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/guides/",
+    "parentCluster": "guides-tun",
+    "targetUrl": "/guides/tun-mode",
+    "articleTitle": "Clash Verge TUN 模式怎么设置",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/tun-mode",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-029",
+    "keyword": "v2rayN 如何导入订阅链接",
+    "primaryKeyword": "v2rayN 如何导入订阅链接",
+    "secondaryKeywords": [
+      "v2rayN 如何导入订阅链接 指南",
+      "v2rayN 如何导入订阅链接 2026"
+    ],
+    "longTailQuestions": [
+      "v2rayN 如何导入订阅链接？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/guides/",
+    "parentCluster": "guides-clients",
+    "targetUrl": "/guides/v2rayn",
+    "articleTitle": "v2rayN 如何导入订阅链接",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/v2rayn",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-030",
+    "keyword": "Shadowrocket 如何添加订阅",
+    "primaryKeyword": "Shadowrocket 如何添加订阅",
+    "secondaryKeywords": [
+      "Shadowrocket 如何添加订阅 指南",
+      "Shadowrocket 如何添加订阅 2026"
+    ],
+    "longTailQuestions": [
+      "Shadowrocket 如何添加订阅？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/guides/",
+    "parentCluster": "guides-clients",
+    "targetUrl": "/guides/shadowrocket",
+    "articleTitle": "Shadowrocket 如何添加订阅",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/shadowrocket",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-031",
+    "keyword": "ChatGPT 无法访问的常见原因",
+    "primaryKeyword": "ChatGPT 无法访问的常见原因",
+    "secondaryKeywords": [
+      "ChatGPT 无法访问的常见原因 指南",
+      "ChatGPT 无法访问的常见原因 2026"
+    ],
+    "longTailQuestions": [
+      "ChatGPT 无法访问的常见原因？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/services/",
+    "parentCluster": "services-ai",
+    "targetUrl": "/services/chatgpt",
+    "articleTitle": "ChatGPT 无法访问的常见原因",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/services/chatgpt",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "wuyou"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-032",
+    "keyword": "Claude 连接失败如何排查",
+    "primaryKeyword": "Claude 连接失败如何排查",
+    "secondaryKeywords": [
+      "Claude 连接失败如何排查 指南",
+      "Claude 连接失败如何排查 2026"
+    ],
+    "longTailQuestions": [
+      "Claude 连接失败如何排查？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/services/",
+    "parentCluster": "services-ai",
+    "targetUrl": "/services/claude",
+    "articleTitle": "Claude 连接失败如何排查",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/services/claude",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-033",
+    "keyword": "IEPL 和 IPLC 有什么区别",
+    "primaryKeyword": "IEPL 和 IPLC 有什么区别",
+    "secondaryKeywords": [
+      "IEPL 和 IPLC 有什么区别 指南",
+      "IEPL 和 IPLC 有什么区别 2026"
+    ],
+    "longTailQuestions": [
+      "IEPL 和 IPLC 有什么区别？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/network/",
+    "parentCluster": "network-lines",
+    "targetUrl": "/network/iepl",
+    "articleTitle": "IEPL 和 IPLC 有什么区别",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/network/iepl",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-034",
+    "keyword": "IPLC 专线架构与成本边界",
+    "primaryKeyword": "IPLC 专线架构与成本边界",
+    "secondaryKeywords": [
+      "IPLC 专线架构与成本边界 指南",
+      "IPLC 专线架构与成本边界 2026"
+    ],
+    "longTailQuestions": [
+      "IPLC 专线架构与成本边界？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/network/",
+    "parentCluster": "network-lines",
+    "targetUrl": "/network/iplc",
+    "articleTitle": "IPLC 专线架构与成本边界",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/network/iplc",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-035",
+    "keyword": "机场节点测速应该看哪些指标",
+    "primaryKeyword": "机场节点测速应该看哪些指标",
+    "secondaryKeywords": [
+      "机场节点测速应该看哪些指标 指南",
+      "机场节点测速应该看哪些指标 2026"
+    ],
+    "longTailQuestions": [
+      "机场节点测速应该看哪些指标？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/network/",
+    "parentCluster": "network-speed",
+    "targetUrl": "/network/speedtest",
+    "articleTitle": "机场节点测速应该看哪些指标",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/network/speedtest",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "yuzhou",
+      "wuyou"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-036",
+    "keyword": "线路倍率怎么算",
+    "primaryKeyword": "线路倍率怎么算",
+    "secondaryKeywords": [
+      "线路倍率怎么算 指南",
+      "线路倍率怎么算 2026"
+    ],
+    "longTailQuestions": [
+      "线路倍率怎么算？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/network/",
+    "parentCluster": "network-billing",
+    "targetUrl": "/network/multiplier",
+    "articleTitle": "线路倍率怎么算",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/network/multiplier",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-037",
+    "keyword": "原生 IP 和机房 IP 有什么区别",
+    "primaryKeyword": "原生 IP 和机房 IP 有什么区别",
+    "secondaryKeywords": [
+      "原生 IP 和机房 IP 有什么区别 指南",
+      "原生 IP 和机房 IP 有什么区别 2026"
+    ],
+    "longTailQuestions": [
+      "原生 IP 和机房 IP 有什么区别？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/network/",
+    "parentCluster": "network-ip",
+    "targetUrl": "/network/native-ip",
+    "articleTitle": "原生 IP 和机房 IP 有什么区别",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/network/native-ip",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-038",
+    "keyword": "独享 IP 与共享专线适应场景",
+    "primaryKeyword": "独享 IP 与共享专线适应场景",
+    "secondaryKeywords": [
+      "独享 IP 与共享专线适应场景 指南",
+      "独享 IP 与共享专线适应场景 2026"
+    ],
+    "longTailQuestions": [
+      "独享 IP 与共享专线适应场景？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/network/",
+    "parentCluster": "network-ip",
+    "targetUrl": "/network/dedicated-ip",
+    "articleTitle": "独享 IP 与共享专线适应场景",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/network/dedicated-ip",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "muguang"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-039",
+    "keyword": "机场订阅链接如何使用",
+    "primaryKeyword": "机场订阅链接如何使用",
+    "secondaryKeywords": [
+      "机场订阅链接如何使用 指南",
+      "机场订阅链接如何使用 2026"
+    ],
+    "longTailQuestions": [
+      "机场订阅链接如何使用？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/guides/",
+    "parentCluster": "guides-sub",
+    "targetUrl": "/guides/subscription",
+    "articleTitle": "机场订阅链接如何使用",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/subscription",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-040",
+    "keyword": "DNS 配置应该注意什么",
+    "primaryKeyword": "DNS 配置应该注意什么",
+    "secondaryKeywords": [
+      "DNS 配置应该注意什么 指南",
+      "DNS 配置应该注意什么 2026"
+    ],
+    "longTailQuestions": [
+      "DNS 配置应该注意什么？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/guides/",
+    "parentCluster": "guides-dns",
+    "targetUrl": "/guides/dns",
+    "articleTitle": "DNS 配置应该注意什么",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/dns",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-041",
+    "keyword": "Clash 分流规则与 Rule-Provider 怎么配置",
+    "primaryKeyword": "Clash 分流规则与 Rule-Provider 怎么配置",
+    "secondaryKeywords": [
+      "Clash 分流规则与 Rule-Provider 怎么配置 指南",
+      "Clash 分流规则与 Rule-Provider 怎么配置 2026"
+    ],
+    "longTailQuestions": [
+      "Clash 分流规则与 Rule-Provider 怎么配置？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/guides/",
+    "parentCluster": "guides-rules",
+    "targetUrl": "/guides/routing-rules",
+    "articleTitle": "Clash 分流规则与 Rule-Provider 怎么配置",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/routing-rules",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-042",
+    "keyword": "停更客户端安全迁移步骤",
+    "primaryKeyword": "停更客户端安全迁移步骤",
+    "secondaryKeywords": [
+      "停更客户端安全迁移步骤 指南",
+      "停更客户端安全迁移步骤 2026"
+    ],
+    "longTailQuestions": [
+      "停更客户端安全迁移步骤？"
+    ],
+    "searchIntent": "How-to",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "tutorial",
+    "parentTopic": "/guides/",
+    "parentCluster": "guides-migration",
+    "targetUrl": "/guides/migration",
+    "articleTitle": "停更客户端安全迁移步骤",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/guides/migration",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-043",
+    "keyword": "所有机场节点突然超时怎么办",
+    "primaryKeyword": "所有机场节点突然超时怎么办",
+    "secondaryKeywords": [
+      "所有机场节点突然超时怎么办 指南",
+      "所有机场节点突然超时怎么办 2026"
+    ],
+    "longTailQuestions": [
+      "所有机场节点突然超时怎么办？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-timeout",
+    "targetUrl": "/troubleshooting/all-timeout",
+    "articleTitle": "所有机场节点突然超时怎么办",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/all-timeout",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-044",
+    "keyword": "单个节点连接超时怎么排查",
+    "primaryKeyword": "单个节点连接超时怎么排查",
+    "secondaryKeywords": [
+      "单个节点连接超时怎么排查 指南",
+      "单个节点连接超时怎么排查 2026"
+    ],
+    "longTailQuestions": [
+      "单个节点连接超时怎么排查？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-timeout",
+    "targetUrl": "/troubleshooting/timeout",
+    "articleTitle": "单个节点连接超时怎么排查",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/timeout",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-045",
+    "keyword": "Clash 更新订阅失败怎么办",
+    "primaryKeyword": "Clash 更新订阅失败怎么办",
+    "secondaryKeywords": [
+      "Clash 更新订阅失败怎么办 指南",
+      "Clash 更新订阅失败怎么办 2026"
+    ],
+    "longTailQuestions": [
+      "Clash 更新订阅失败怎么办？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-sub",
+    "targetUrl": "/troubleshooting/subscription-failed",
+    "articleTitle": "Clash 更新订阅失败怎么办",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/subscription-failed",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-046",
+    "keyword": "订阅链接返回 200 但内容为空怎么办",
+    "primaryKeyword": "订阅链接返回 200 但内容为空怎么办",
+    "secondaryKeywords": [
+      "订阅链接返回 200 但内容为空怎么办 指南",
+      "订阅链接返回 200 但内容为空怎么办 2026"
+    ],
+    "longTailQuestions": [
+      "订阅链接返回 200 但内容为空怎么办？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-sub",
+    "targetUrl": "/troubleshooting/empty-subscription",
+    "articleTitle": "订阅链接返回 200 但内容为空怎么办",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/empty-subscription",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-047",
+    "keyword": "DNS 错误怎么排查",
+    "primaryKeyword": "DNS 错误怎么排查",
+    "secondaryKeywords": [
+      "DNS 错误怎么排查 指南",
+      "DNS 错误怎么排查 2026"
+    ],
+    "longTailQuestions": [
+      "DNS 错误怎么排查？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-dns",
+    "targetUrl": "/troubleshooting/dns-error",
+    "articleTitle": "DNS 错误怎么排查",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/dns-error",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-048",
+    "keyword": "TUN 模式导致网络异常怎么恢复",
+    "primaryKeyword": "TUN 模式导致网络异常怎么恢复",
+    "secondaryKeywords": [
+      "TUN 模式导致网络异常怎么恢复 指南",
+      "TUN 模式导致网络异常怎么恢复 2026"
+    ],
+    "longTailQuestions": [
+      "TUN 模式导致网络异常怎么恢复？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-tun",
+    "targetUrl": "/troubleshooting/tun-error",
+    "articleTitle": "TUN 模式导致网络异常怎么恢复",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/tun-error",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-049",
+    "keyword": "节点连接成功但打不开网页怎么办",
+    "primaryKeyword": "节点连接成功但打不开网页怎么办",
+    "secondaryKeywords": [
+      "节点连接成功但打不开网页怎么办 指南",
+      "节点连接成功但打不开网页怎么办 2026"
+    ],
+    "longTailQuestions": [
+      "节点连接成功但打不开网页怎么办？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-connect",
+    "targetUrl": "/troubleshooting/cannot-connect",
+    "articleTitle": "节点连接成功但打不开网页怎么办",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/cannot-connect",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-050",
+    "keyword": "客户端无法启动怎么解决",
+    "primaryKeyword": "客户端无法启动怎么解决",
+    "secondaryKeywords": [
+      "客户端无法启动怎么解决 指南",
+      "客户端无法启动怎么解决 2026"
+    ],
+    "longTailQuestions": [
+      "客户端无法启动怎么解决？"
+    ],
+    "searchIntent": "Troubleshooting",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "troubleshooting",
+    "parentTopic": "/troubleshooting/",
+    "parentCluster": "ts-start",
+    "targetUrl": "/troubleshooting/cannot-start",
+    "articleTitle": "客户端无法启动怎么解决",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/troubleshooting/cannot-start",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-051",
+    "keyword": "如何确认机场是否跑路停运",
+    "primaryKeyword": "如何确认机场是否跑路停运",
+    "secondaryKeywords": [
+      "如何确认机场是否跑路停运 指南",
+      "如何确认机场是否跑路停运 2026"
+    ],
+    "longTailQuestions": [
+      "如何确认机场是否跑路停运？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/risks/",
+    "parentCluster": "risks-exit",
+    "targetUrl": "/risks/exit-scam",
+    "articleTitle": "如何确认机场是否跑路停运",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/risks/exit-scam",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-052",
+    "keyword": "如何寻找功能相近的替代品牌",
+    "primaryKeyword": "如何寻找功能相近的替代品牌",
+    "secondaryKeywords": [
+      "如何寻找功能相近的替代品牌 指南",
+      "如何寻找功能相近的替代品牌 2026"
+    ],
+    "longTailQuestions": [
+      "如何寻找功能相近的替代品牌？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/risks/",
+    "parentCluster": "risks-alt",
+    "targetUrl": "/risks/alternatives",
+    "articleTitle": "如何寻找功能相近的替代品牌",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/risks/alternatives",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "yifan"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-053",
+    "keyword": "长期预付机场套餐有哪些风险",
+    "primaryKeyword": "长期预付机场套餐有哪些风险",
+    "secondaryKeywords": [
+      "长期预付机场套餐有哪些风险 指南",
+      "长期预付机场套餐有哪些风险 2026"
+    ],
+    "longTailQuestions": [
+      "长期预付机场套餐有哪些风险？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/risks/",
+    "parentCluster": "risks-long",
+    "targetUrl": "/risks/long-term-plans",
+    "articleTitle": "长期预付机场套餐有哪些风险",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/risks/long-term-plans",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-054",
+    "keyword": "机场不退款怎么办与条款边界",
+    "primaryKeyword": "机场不退款怎么办与条款边界",
+    "secondaryKeywords": [
+      "机场不退款怎么办与条款边界 指南",
+      "机场不退款怎么办与条款边界 2026"
+    ],
+    "longTailQuestions": [
+      "机场不退款怎么办与条款边界？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/risks/",
+    "parentCluster": "risks-refund",
+    "targetUrl": "/risks/refund",
+    "articleTitle": "机场不退款怎么办与条款边界",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/risks/refund",
+    "relatedArticles": [],
+    "relatedBrands": [
+      "guangsuyun",
+      "yinxingren"
+    ],
+    "conversionIntent": "soft-commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "KW-055",
+    "keyword": "机场订阅链接泄露有什么风险",
+    "primaryKeyword": "机场订阅链接泄露有什么风险",
+    "secondaryKeywords": [
+      "机场订阅链接泄露有什么风险 指南",
+      "机场订阅链接泄露有什么风险 2026"
+    ],
+    "longTailQuestions": [
+      "机场订阅链接泄露有什么风险？"
+    ],
+    "searchIntent": "Informational",
+    "audience": "中文网络工具与跨境服务用户",
+    "contentType": "guide",
+    "parentTopic": "/risks/",
+    "parentCluster": "risks-leak",
+    "targetUrl": "/risks/subscription-leak",
+    "articleTitle": "机场订阅链接泄露有什么风险",
+    "contentOutline": [
+      "Answer-First 结论",
+      "适用边界与前提",
+      "实操/数据对比",
+      "常见误区与 FAQ"
+    ],
+    "existingUrl": "/risks/subscription-leak",
+    "relatedArticles": [],
+    "relatedBrands": [],
+    "conversionIntent": "informational",
+    "contentPriority": "P1",
+    "contentStatus": "upgrading",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json",
+      "data/clients/clients.json",
+      "data/brands/speedtest-manifest.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-guangsuyun",
+    "keyword": "光速云评测",
+    "primaryKeyword": "光速云评测",
+    "secondaryKeywords": [
+      "光速云怎么样",
+      "光速云套餐价格",
+      "光速云优惠码"
+    ],
+    "longTailQuestions": [
+      "光速云支持 Clash 或第三方客户端吗？",
+      "光速云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/guangsuyun",
+    "articleTitle": "光速云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/guangsuyun",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "guangsuyun"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "published",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-muguang",
+    "keyword": "暮光加速评测",
+    "primaryKeyword": "暮光加速评测",
+    "secondaryKeywords": [
+      "暮光加速怎么样",
+      "暮光加速套餐价格",
+      "暮光加速优惠码"
+    ],
+    "longTailQuestions": [
+      "暮光加速支持 Clash 或第三方客户端吗？",
+      "暮光加速靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/muguang",
+    "articleTitle": "暮光加速深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/muguang",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "muguang"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-feimao",
+    "keyword": "飞猫云评测",
+    "primaryKeyword": "飞猫云评测",
+    "secondaryKeywords": [
+      "飞猫云怎么样",
+      "飞猫云套餐价格",
+      "飞猫云优惠码"
+    ],
+    "longTailQuestions": [
+      "飞猫云支持 Clash 或第三方客户端吗？",
+      "飞猫云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/feimao",
+    "articleTitle": "飞猫云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/feimao",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "feimao"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-weifeng",
+    "keyword": "微风网络评测",
+    "primaryKeyword": "微风网络评测",
+    "secondaryKeywords": [
+      "微风网络怎么样",
+      "微风网络套餐价格",
+      "微风网络优惠码"
+    ],
+    "longTailQuestions": [
+      "微风网络支持 Clash 或第三方客户端吗？",
+      "微风网络靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/weifeng",
+    "articleTitle": "微风网络深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/weifeng",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "weifeng"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-dalaoyun",
+    "keyword": "大佬云评测",
+    "primaryKeyword": "大佬云评测",
+    "secondaryKeywords": [
+      "大佬云怎么样",
+      "大佬云套餐价格",
+      "大佬云优惠码"
+    ],
+    "longTailQuestions": [
+      "大佬云支持 Clash 或第三方客户端吗？",
+      "大佬云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/dalaoyun",
+    "articleTitle": "大佬云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/dalaoyun",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "dalaoyun"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-xingdaomeng",
+    "keyword": "星岛梦评测",
+    "primaryKeyword": "星岛梦评测",
+    "secondaryKeywords": [
+      "星岛梦怎么样",
+      "星岛梦套餐价格",
+      "星岛梦优惠码"
+    ],
+    "longTailQuestions": [
+      "星岛梦支持 Clash 或第三方客户端吗？",
+      "星岛梦靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/xingdaomeng",
+    "articleTitle": "星岛梦深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/xingdaomeng",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "xingdaomeng"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-yinxingren",
+    "keyword": "隐形人评测",
+    "primaryKeyword": "隐形人评测",
+    "secondaryKeywords": [
+      "隐形人怎么样",
+      "隐形人套餐价格",
+      "隐形人优惠码"
+    ],
+    "longTailQuestions": [
+      "隐形人支持 Clash 或第三方客户端吗？",
+      "隐形人靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/yinxingren",
+    "articleTitle": "隐形人深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/yinxingren",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "yinxingren"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-xiaoming",
+    "keyword": "小明Cloud评测",
+    "primaryKeyword": "小明Cloud评测",
+    "secondaryKeywords": [
+      "小明Cloud怎么样",
+      "小明Cloud套餐价格",
+      "小明Cloud优惠码"
+    ],
+    "longTailQuestions": [
+      "小明Cloud支持 Clash 或第三方客户端吗？",
+      "小明Cloud靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/xiaoming",
+    "articleTitle": "小明Cloud深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/xiaoming",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "xiaoming"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-wuyou",
+    "keyword": "无忧链接评测",
+    "primaryKeyword": "无忧链接评测",
+    "secondaryKeywords": [
+      "无忧链接怎么样",
+      "无忧链接套餐价格",
+      "无忧链接优惠码"
+    ],
+    "longTailQuestions": [
+      "无忧链接支持 Clash 或第三方客户端吗？",
+      "无忧链接靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/wuyou",
+    "articleTitle": "无忧链接深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/wuyou",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "wuyou"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-weitu",
+    "keyword": "唯兔云评测",
+    "primaryKeyword": "唯兔云评测",
+    "secondaryKeywords": [
+      "唯兔云怎么样",
+      "唯兔云套餐价格",
+      "唯兔云优惠码"
+    ],
+    "longTailQuestions": [
+      "唯兔云支持 Clash 或第三方客户端吗？",
+      "唯兔云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/weitu",
+    "articleTitle": "唯兔云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/weitu",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "weitu"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-firefly",
+    "keyword": "Firefly（萤火虫）评测",
+    "primaryKeyword": "Firefly（萤火虫）评测",
+    "secondaryKeywords": [
+      "Firefly（萤火虫）怎么样",
+      "Firefly（萤火虫）套餐价格",
+      "Firefly（萤火虫）优惠码"
+    ],
+    "longTailQuestions": [
+      "Firefly（萤火虫）支持 Clash 或第三方客户端吗？",
+      "Firefly（萤火虫）靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/firefly",
+    "articleTitle": "Firefly（萤火虫）深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/firefly",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "firefly"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P0",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-ermao",
+    "keyword": "二猫云评测",
+    "primaryKeyword": "二猫云评测",
+    "secondaryKeywords": [
+      "二猫云怎么样",
+      "二猫云套餐价格",
+      "二猫云优惠码"
+    ],
+    "longTailQuestions": [
+      "二猫云支持 Clash 或第三方客户端吗？",
+      "二猫云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/ermao",
+    "articleTitle": "二猫云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/ermao",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "ermao"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-yuzhou",
+    "keyword": "宇宙云评测",
+    "primaryKeyword": "宇宙云评测",
+    "secondaryKeywords": [
+      "宇宙云怎么样",
+      "宇宙云套餐价格",
+      "宇宙云优惠码"
+    ],
+    "longTailQuestions": [
+      "宇宙云支持 Clash 或第三方客户端吗？",
+      "宇宙云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/yuzhou",
+    "articleTitle": "宇宙云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/yuzhou",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "yuzhou"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-u1s1",
+    "keyword": "U1S1评测",
+    "primaryKeyword": "U1S1评测",
+    "secondaryKeywords": [
+      "U1S1怎么样",
+      "U1S1套餐价格",
+      "U1S1优惠码"
+    ],
+    "longTailQuestions": [
+      "U1S1支持 Clash 或第三方客户端吗？",
+      "U1S1靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/u1s1",
+    "articleTitle": "U1S1深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/u1s1",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "u1s1"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-lingmao",
+    "keyword": "灵猫网络评测",
+    "primaryKeyword": "灵猫网络评测",
+    "secondaryKeywords": [
+      "灵猫网络怎么样",
+      "灵猫网络套餐价格",
+      "灵猫网络优惠码"
+    ],
+    "longTailQuestions": [
+      "灵猫网络支持 Clash 或第三方客户端吗？",
+      "灵猫网络靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/lingmao",
+    "articleTitle": "灵猫网络深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/lingmao",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "lingmao"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-jilian",
+    "keyword": "极连云评测",
+    "primaryKeyword": "极连云评测",
+    "secondaryKeywords": [
+      "极连云怎么样",
+      "极连云套餐价格",
+      "极连云优惠码"
+    ],
+    "longTailQuestions": [
+      "极连云支持 Clash 或第三方客户端吗？",
+      "极连云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/jilian",
+    "articleTitle": "极连云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/jilian",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "jilian"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-guangnian",
+    "keyword": "光年梯评测",
+    "primaryKeyword": "光年梯评测",
+    "secondaryKeywords": [
+      "光年梯怎么样",
+      "光年梯套餐价格",
+      "光年梯优惠码"
+    ],
+    "longTailQuestions": [
+      "光年梯支持 Clash 或第三方客户端吗？",
+      "光年梯靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/guangnian",
+    "articleTitle": "光年梯深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/guangnian",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "guangnian"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-yifan",
+    "keyword": "一翻云评测",
+    "primaryKeyword": "一翻云评测",
+    "secondaryKeywords": [
+      "一翻云怎么样",
+      "一翻云套餐价格",
+      "一翻云优惠码"
+    ],
+    "longTailQuestions": [
+      "一翻云支持 Clash 或第三方客户端吗？",
+      "一翻云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/yifan",
+    "articleTitle": "一翻云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/yifan",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "yifan"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-sogo",
+    "keyword": "SOGO 云评测",
+    "primaryKeyword": "SOGO 云评测",
+    "secondaryKeywords": [
+      "SOGO 云怎么样",
+      "SOGO 云套餐价格",
+      "SOGO 云优惠码"
+    ],
+    "longTailQuestions": [
+      "SOGO 云支持 Clash 或第三方客户端吗？",
+      "SOGO 云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/sogo",
+    "articleTitle": "SOGO 云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/sogo",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "sogo"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-kexin",
+    "keyword": "可信云评测",
+    "primaryKeyword": "可信云评测",
+    "secondaryKeywords": [
+      "可信云怎么样",
+      "可信云套餐价格",
+      "可信云优惠码"
+    ],
+    "longTailQuestions": [
+      "可信云支持 Clash 或第三方客户端吗？",
+      "可信云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/kexin",
+    "articleTitle": "可信云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/kexin",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "kexin"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-sujie",
+    "keyword": "速界评测",
+    "primaryKeyword": "速界评测",
+    "secondaryKeywords": [
+      "速界怎么样",
+      "速界套餐价格",
+      "速界优惠码"
+    ],
+    "longTailQuestions": [
+      "速界支持 Clash 或第三方客户端吗？",
+      "速界靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/sujie",
+    "articleTitle": "速界深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/sujie",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "sujie"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-shanyue",
+    "keyword": "闪跃评测",
+    "primaryKeyword": "闪跃评测",
+    "secondaryKeywords": [
+      "闪跃怎么样",
+      "闪跃套餐价格",
+      "闪跃优惠码"
+    ],
+    "longTailQuestions": [
+      "闪跃支持 Clash 或第三方客户端吗？",
+      "闪跃靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/shanyue",
+    "articleTitle": "闪跃深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/shanyue",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "shanyue"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-quanqiu",
+    "keyword": "全球云评测",
+    "primaryKeyword": "全球云评测",
+    "secondaryKeywords": [
+      "全球云怎么样",
+      "全球云套餐价格",
+      "全球云优惠码"
+    ],
+    "longTailQuestions": [
+      "全球云支持 Clash 或第三方客户端吗？",
+      "全球云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/quanqiu",
+    "articleTitle": "全球云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/quanqiu",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "quanqiu"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-shandianshu",
+    "keyword": "闪电鼠评测",
+    "primaryKeyword": "闪电鼠评测",
+    "secondaryKeywords": [
+      "闪电鼠怎么样",
+      "闪电鼠套餐价格",
+      "闪电鼠优惠码"
+    ],
+    "longTailQuestions": [
+      "闪电鼠支持 Clash 或第三方客户端吗？",
+      "闪电鼠靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/shandianshu",
+    "articleTitle": "闪电鼠深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/shandianshu",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "shandianshu"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-yunjiexian",
+    "keyword": "云界线评测",
+    "primaryKeyword": "云界线评测",
+    "secondaryKeywords": [
+      "云界线怎么样",
+      "云界线套餐价格",
+      "云界线优惠码"
+    ],
+    "longTailQuestions": [
+      "云界线支持 Clash 或第三方客户端吗？",
+      "云界线靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/yunjiexian",
+    "articleTitle": "云界线深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/yunjiexian",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "yunjiexian"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-liulianyun",
+    "keyword": "榴莲云评测",
+    "primaryKeyword": "榴莲云评测",
+    "secondaryKeywords": [
+      "榴莲云怎么样",
+      "榴莲云套餐价格",
+      "榴莲云优惠码"
+    ],
+    "longTailQuestions": [
+      "榴莲云支持 Clash 或第三方客户端吗？",
+      "榴莲云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/liulianyun",
+    "articleTitle": "榴莲云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/liulianyun",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "liulianyun"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-shenxing",
+    "keyword": "神行加速评测",
+    "primaryKeyword": "神行加速评测",
+    "secondaryKeywords": [
+      "神行加速怎么样",
+      "神行加速套餐价格",
+      "神行加速优惠码"
+    ],
+    "longTailQuestions": [
+      "神行加速支持 Clash 或第三方客户端吗？",
+      "神行加速靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/shenxing",
+    "articleTitle": "神行加速深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/shenxing",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "shenxing"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-huanqiuti",
+    "keyword": "环球梯评测",
+    "primaryKeyword": "环球梯评测",
+    "secondaryKeywords": [
+      "环球梯怎么样",
+      "环球梯套餐价格",
+      "环球梯优惠码"
+    ],
+    "longTailQuestions": [
+      "环球梯支持 Clash 或第三方客户端吗？",
+      "环球梯靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/huanqiuti",
+    "articleTitle": "环球梯深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/huanqiuti",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "huanqiuti"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-tiziyun",
+    "keyword": "梯子云评测",
+    "primaryKeyword": "梯子云评测",
+    "secondaryKeywords": [
+      "梯子云怎么样",
+      "梯子云套餐价格",
+      "梯子云优惠码"
+    ],
+    "longTailQuestions": [
+      "梯子云支持 Clash 或第三方客户端吗？",
+      "梯子云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/tiziyun",
+    "articleTitle": "梯子云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/tiziyun",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "tiziyun"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-lingdong",
+    "keyword": "灵动云评测",
+    "primaryKeyword": "灵动云评测",
+    "secondaryKeywords": [
+      "灵动云怎么样",
+      "灵动云套餐价格",
+      "灵动云优惠码"
+    ],
+    "longTailQuestions": [
+      "灵动云支持 Clash 或第三方客户端吗？",
+      "灵动云靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/lingdong",
+    "articleTitle": "灵动云深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/lingdong",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "lingdong"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-langwang",
+    "keyword": "浪网评测",
+    "primaryKeyword": "浪网评测",
+    "secondaryKeywords": [
+      "浪网怎么样",
+      "浪网套餐价格",
+      "浪网优惠码"
+    ],
+    "longTailQuestions": [
+      "浪网支持 Clash 或第三方客户端吗？",
+      "浪网靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/langwang",
+    "articleTitle": "浪网深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/langwang",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "langwang"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  },
+  {
+    "id": "BR-edgenova",
+    "keyword": "边缘节点 EdgeNova评测",
+    "primaryKeyword": "边缘节点 EdgeNova评测",
+    "secondaryKeywords": [
+      "边缘节点 EdgeNova怎么样",
+      "边缘节点 EdgeNova套餐价格",
+      "边缘节点 EdgeNova优惠码"
+    ],
+    "longTailQuestions": [
+      "边缘节点 EdgeNova支持 Clash 或第三方客户端吗？",
+      "边缘节点 EdgeNova靠谱吗？"
+    ],
+    "searchIntent": "Commercial Investigation",
+    "audience": "品牌购买前调研用户",
+    "contentType": "brand-review",
+    "parentTopic": "/brands/",
+    "parentCluster": "brand-reviews",
+    "targetUrl": "/brands/edgenova",
+    "articleTitle": "边缘节点 EdgeNova深度评测与客户端兼容档案",
+    "contentOutline": [
+      "核心结论",
+      "品牌档案",
+      "客户端适配",
+      "套餐价格与单价",
+      "测速/解锁与冲突说明",
+      "FAQ 与官方入口"
+    ],
+    "existingUrl": "/brands/edgenova",
+    "relatedArticles": [
+      "/brands/reviews",
+      "/brands/plans"
+    ],
+    "relatedBrands": [
+      "edgenova"
+    ],
+    "conversionIntent": "commercial",
+    "contentPriority": "P1",
+    "contentStatus": "upgraded-ready",
+    "searchVolumeStatus": "unverified",
+    "sourceRequirements": [
+      "data/brands/brands.json"
+    ],
+    "lastReviewedAt": "2026-11-26"
+  }
+]

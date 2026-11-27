@@ -1,0 +1,47 @@
+{
+  "updatedAt": "2026-11-26",
+  "legend": {
+    "supported": "确认支持（官方项目或文档明确说明）",
+    "partial": "部分兼容 / 需转换或特定版本",
+    "unsupported": "明确不支持",
+    "custom-only": "仅支持服务商专属客户端（不提供第三方订阅）",
+    "third-party-only": "支持第三方客户端订阅（无专属客户端资料）",
+    "both": "提供自研专属客户端，同时支持第三方订阅导入",
+    "pending": "资料待核实（不凭猜测推断）"
+  },
+  "operatingSystems": ["Windows", "Android", "iOS", "macOS", "Linux", "OpenWrt"],
+  "protocols": ["Shadowsocks", "VMess", "VLESS", "Trojan", "Reality", "Hysteria2", "TUIC", "AnyTLS", "WireGuard"],
+  "features": [
+    { "key": "tun", "label": "TUN / 透明虚拟网卡" },
+    { "key": "fakeIp", "label": "Fake-IP DNS" },
+    { "key": "ruleProvider", "label": "远程规则集 / Rule-Provider" },
+    { "key": "scriptOverride", "label": "脚本 / Merge 覆写" },
+    { "key": "perAppProxy", "label": "分应用代理 (移动端)" },
+    { "key": "trafficLog", "label": "实时连接与请求日志" }
+  ],
+  "clientFeatures": {
+    "clash-verge-rev": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "v2rayn": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "partial", "scriptOverride": "unsupported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "v2rayng": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "partial", "scriptOverride": "unsupported", "perAppProxy": "supported", "trafficLog": "partial" },
+    "shadowrocket": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "flclash": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "partial", "perAppProxy": "supported", "trafficLog": "supported" },
+    "hiddify": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "partial", "scriptOverride": "unsupported", "perAppProxy": "supported", "trafficLog": "supported" },
+    "karing": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "partial", "perAppProxy": "supported", "trafficLog": "supported" },
+    "clash-mi": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "partial", "perAppProxy": "supported", "trafficLog": "supported" },
+    "clash-nyanpasu": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "mihomo-party": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "clash-meta-for-android": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "partial", "perAppProxy": "supported", "trafficLog": "supported" },
+    "nekobox": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "partial", "scriptOverride": "unsupported", "perAppProxy": "supported", "trafficLog": "supported" },
+    "stash": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "quantumult-x": { "tun": "supported", "fakeIp": "unsupported", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "surge": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "streisand": { "tun": "supported", "fakeIp": "unsupported", "ruleProvider": "unsupported", "scriptOverride": "unsupported", "perAppProxy": "unsupported", "trafficLog": "partial" },
+    "potatso": { "tun": "supported", "fakeIp": "unsupported", "ruleProvider": "unsupported", "scriptOverride": "unsupported", "perAppProxy": "unsupported", "trafficLog": "unsupported" },
+    "oneclick": { "tun": "supported", "fakeIp": "unsupported", "ruleProvider": "unsupported", "scriptOverride": "unsupported", "perAppProxy": "unsupported", "trafficLog": "unsupported" },
+    "v2raya": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "partial", "scriptOverride": "unsupported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "openclash": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "supported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "passwall2": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "partial", "scriptOverride": "unsupported", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "nikki": { "tun": "supported", "fakeIp": "supported", "ruleProvider": "supported", "scriptOverride": "partial", "perAppProxy": "unsupported", "trafficLog": "supported" },
+    "homeproxy": { "tun": "supported", "fakeIp": "partial", "ruleProvider": "partial", "scriptOverride": "unsupported", "perAppProxy": "unsupported", "trafficLog": "supported" }
+  }
+}

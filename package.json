@@ -1,0 +1,26 @@
+{
+  "name": "kehuanduanwiki-biz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "客户端百科 (Client Wiki) — 网络客户端软件百科、官方下载导航、技术文档、兼容性数据库与机场品牌评测平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/pre-pagefind.mjs && pagefind --site docs/.vitepress/dist --output-subdir pagefind && node scripts/postbuild.mjs",
+    "build:vp": "vitepress build docs",
+    "search:index": "pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "preview": "vitepress preview docs",
+    "typecheck": "tsc --noEmit",
+    "versions:check": "node scripts/check-versions.mjs",
+    "qa": "node scripts/qa-check.mjs",
+    "verify": "npm run typecheck && npm run build && npm run qa"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "typescript": "^5.7.3",
+    "vitepress": "^1.6.3"
+  }
+}

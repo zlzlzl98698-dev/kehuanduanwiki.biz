@@ -1,0 +1,52 @@
+[
+  {
+    "q": "什么是网络代理客户端，它和机场服务有什么区别？",
+    "answerTarget": "/clients/",
+    "cluster": "clients-core"
+  },
+  {
+    "q": "Clash for Windows 停更后应该迁移到哪个客户端？",
+    "answerTarget": "/clients/clash-for-windows/",
+    "cluster": "clients-core"
+  },
+  {
+    "q": "Clash Verge Rev、v2rayN 和 FlClash 在 Windows 上有什么区别？",
+    "answerTarget": "/compare/clients/clash-verge-rev-vs-v2rayn",
+    "cluster": "client-compare"
+  },
+  {
+    "q": "苹果 iOS 端 Shadowrocket、Stash、Quantumult X 都是免费软件吗？",
+    "answerTarget": "/clients/ios/",
+    "cluster": "os-platforms"
+  },
+  {
+    "q": "Mihomo 内核与 sing-box 核心有什么技术差异？",
+    "answerTarget": "/compare/clients/mihomo-vs-sing-box",
+    "cluster": "client-compare"
+  },
+  {
+    "q": "光速云支持哪些客户端，99元/年折合每月多少？",
+    "answerTarget": "/brands/guangsuyun",
+    "cluster": "brands-review"
+  },
+  {
+    "q": "支持第三方订阅的机场和只提供专属客户端的机场有什么区别？",
+    "answerTarget": "/compare/clients/custom-vs-third-party",
+    "cluster": "recommend-hub"
+  },
+  {
+    "q": "为什么部分机场支持 VLESS 却不能直接导入 Clash for Windows？",
+    "answerTarget": "/compatibility/",
+    "cluster": "compatibility"
+  },
+  {
+    "q": "OpenWrt 软路由安装 Nikki 对系统版本有什么硬性要求？",
+    "answerTarget": "/clients/nikki/",
+    "cluster": "os-platforms"
+  },
+  {
+    "q": "订阅更新失败或节点全部超时如何排查？",
+    "answerTarget": "/troubleshooting/subscription-failed",
+    "cluster": "guides-troubleshooting"
+  }
+]
